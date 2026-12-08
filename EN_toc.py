@@ -2,7 +2,7 @@
 
 
 # Edit the flashcard TOC text between the `"""`s   Do not edit the Vatican's TOC text right of the `#`
-TOC_LINES = [
+TOCLINES = [
 
     """ Magnifica Humanitas"""                     , # Magnifica Humanitas
     """  _ INTRODUCTION"""                         , # Introduction
@@ -70,7 +70,7 @@ TOC_LINES = [
     """    2. Force without limits"""              , # Force without limits
     """    3. Weapons & artificial intelligence""" , # Weapons and artificial intelligence
     """    4. The crisis of multilateralism"""     , # The crisis of multilateralism
-    """    5. A supposed political realism"""      , # A supposed political realism
+    """    5. Supposed political realism"""        , # A supposed political realism
     """   C. Building civilization of love"""      , # Building the civilization of love
     """    1. We can all do our part"""            , # We can all do our part
     """    2. The need to disarm words"""          , # The need to disarm words
