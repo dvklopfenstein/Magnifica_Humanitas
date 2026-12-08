@@ -3,7 +3,7 @@
 
 '''Edit the flashcard TOC text between the `"""s;                     Do not edit the Vatican's TOC text right of the `#`'''
 
-TOC_LINES = [
+TOCLINES = [
 
     """ Magnifica Humanitas"""                                        , # Magnifica Humanitas
     """  _ المقدّمة"""                                                , # المقدّمة
