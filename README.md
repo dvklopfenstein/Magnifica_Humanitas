@@ -1,9 +1,10 @@
 # [Remaining human in the age of AI](https://www.vaticannews.va/en/pope/news/2026-05/encyclical-magnifica-humanitas-editorial-tornielli-ai-pope-leo.html)
-Remaining human in the age of Artificial Intelligence
+Remaining human in the age of Artificial Intelligence: [***Magnifica Humanitas***](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
 
-*[**Truly Know**](#know-his-teachings) Pope Leo XIV's social teachings* (+42,000 words) using the Anki flashcard system
+*[**Truly Know**](#know-his-teachings) Pope Leo XIV's social teachings* (+42,000 words)
+using the [Anki](https://apps.ankiweb.net/) flashcard system
 
-Anki flashcards coming soon. [**Contributions**](https://github.com/dvklopfenstein/Magnifica_Humanitas/blob/main/CONTRIBUTING.md) are most welcome.
+Anki flashcards coming soon. [**Contributions**](https://github.com/dvklopfenstein/Magnifica_Humanitas/blob/main/CONTRIBUTING.md) are heartily welcome.
 
 
 [![People Together](doc/images/people_together.jpeg)](https://www.vaticannews.va/en/pope/news/2026-05/encyclical-magnifica-humanitas-editorial-tornielli-ai-pope-leo.html)
@@ -22,18 +23,20 @@ is intended for extensive circulation
 
 ## 1. The Encyclical
 Pope Leo's 42,000 word Encyclical, [***Magnifica Humanitas***](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html), presented Monday, May 25, 2026.
-* [**Audiobook**](https://www.vaticannews.va/en/podcast/magnifica-humanitas.html) (free: $0) read by real human persons
+* [**Vatican Audiobook**](https://www.vaticannews.va/en/podcast/magnifica-humanitas.html) (free: $0) read by real human persons
 * [**markdown**](https://github.com/dvklopfenstein/Magnifica_Humanitas/blob/main/Magnifica_Humanitas-EN.md) to:
   * [**edit**](https://github.com/dvklopfenstein/Magnifica_Humanitas/fork) notes or
   * [**view**](https://github.com/biaojiang/mdviewer) rendered markdown locally
   * Create Anki flashcard material
 
 <!--
+DO NOT REMOVE
 |AZ|Vatican                                                                                                        |Markdown
 |--|---------------------------------------------------------------------------------------------------------------|--------
-|AR|[Arabic](https://www.vatican.va/content/leo-xiv/ar/encyclicals/documents/20260515-magnifica-humanitas.html)    |الرسائل العامة البابوية
+|AR|[Arabic](https://www.vatican.va/content/leo-xiv/ar/encyclicals/documents/20260515-magnifica-humanitas.html)    |العربية
+|BE|[Belarusian](https://www.vatican.va/content/leo-xiv/be/encyclicals/documents/20260515-magnifica-humanitas.html)|Беларуская
 |DE|[German](https://www.vatican.va/content/leo-xiv/de/encyclicals/documents/20260515-magnifica-humanitas.html)    |Deutsch
-|EN|[English](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)   |[English](Magnifica_Humanitas-EN.md)
+|EN|[English](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)   |English
 |ES|[Spanish](https://www.vatican.va/content/leo-xiv/es/encyclicals/documents/20260515-magnifica-humanitas.html)   |Español
 |FR|[French](https://www.vatican.va/content/leo-xiv/fr/encyclicals/documents/20260515-magnifica-humanitas.html)    |Français
 |IT|[Italian](https://www.vatican.va/content/leo-xiv/it/encyclicals/documents/20260515-magnifica-humanitas.html)   |Italiano
@@ -65,6 +68,9 @@ to enter a excellent medical school.
 
 <!-- ---------------------------------------------------------------------------- -->
 # News
+* 2026/10/07-2026/10/14 Pope Leo calls for:
+  * [Ten years after Amoris Laetitia: proclaiming the Gospel with families today](https://www.amorislaetitia.va/en.html)
+  * [Amoris Laetitia](https://www.vatican.va/content/dam/francesco/pdf/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia_en.pdf); Pope Francis "Joy of Love"
 * 2026/10/05 [NYC AI Hearing Raises Major Questions](https://patch.com/new-york/ditmaspark/s/kt1fx/nyc-ai-hearing-raises-major-questions)
 * 2026/09/29 Before the presentation of the encyclical, The New York Times reports:    
   [Billionaire co-founder of Anthropic pressured Pope-claiming AI models might be "conscious"](https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html);    
@@ -93,10 +99,11 @@ to enter a excellent medical school.
 * [GitHub Search for *Magnifica Humanitas*](https://github.com/search?q=Magnifica+Humanitas&type=repositories)
 * [GitHub Search for Vatican](https://github.com/search?q=vatican&type=repositories)
 * [This repo](https://dvklopfenstein.github.io/Magnifica_Humanitas/)
-* [Skilled coders hate AI (LLM models specifically):](https://www.youtube.com/watch?v=2ZU3j4GQ4K8&list=PLCAnsuyJ3jb4)
+* [Skilled coders](https://www.youtube.com/@brettcodes/videos) [hate AI (LLM models specifically):](https://www.youtube.com/watch?v=2ZU3j4GQ4K8&list=PLCAnsuyJ3jb4)
   * [A year of agentic coding and its results](https://youtu.be/2ZU3j4GQ4K8?si=cyRQtbwpyosKQQM5)
   * [Prototyping and building production projects was possible before without AI](https://youtu.be/P6FZKrE-Hfo?si=ps7MVwU0LoP27szo)
   * [Quitting AI greatly improved this coder's mental health and enjoyment of life](https://youtu.be/Er6nrS46z4c?si=m5i4nFgrO0ZJoUG5)
+* [A computer scientist's podcast](https://www.thedeeplife.com/podcasts)
 * [transcript](https://www.rev.com/transcripts/pope-leo-xiv-on-ai)
 
 <!-- ---------------------------------------------------------------------------- -->
