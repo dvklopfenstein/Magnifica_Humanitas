@@ -2203,7 +2203,7 @@ Given in Rome, at Saint Peter’s, on 15 May, in the year 2026, the second of my
 [^120]: R. Guardini, Das Ende der Neuzeit, Würzburg 1951, 89.    
 [^121]: Saint Paul VI, Address on the occasion of the 25th Anniversary of the FAO (16 November 1970): AAS 62 (1970), 833.    
 [^122]: Cf. Francis, Address to the Council for an Inclusive Capitalism (11 November 2019): L’Osservatore Romano, 11-12 November 2019, 8.    
-[^123]: Cf. Dicastery for the Doctrine of the Faith – Dicastery for Culture and Education, Note Antiqua et Nova (14 January 2025): AAS 117 (2025), 159-210; Francis, Message for the 57th World Day of Peace (8 December 2023): AAS 116 (2024), 54-64; Francis, Message for the 58th World Day of Social Communications (24 January 2024): AAS 116 (2024), 261-266; Francis, Address to the G7 Session on Artificial Intelligence: “An exciting and fearsome tool” (14 June 2024): AAS 116 (2024), 866-875; International Theological Commission, Quo vadis, humanitas? Thinking about Christian anthropology in the face of some scenarios on the future of humanity (9 February 2026); Message for the 60th World Day of Social Communications (24 January 2026): L’Osservatore Romano, 24 January 2026, 2-3.    
+[^123]: Cf. Dicastery for the Doctrine of the Faith – Dicastery for Culture and Education, Note Antiqua et Nova (14 January 2025): AAS 117 (2025), 159-210; Francis, Message for the 57th World Day of Peace (8 December 2023): AAS 116 (2024), 54-64; Francis, Message for the 58th World Day of Social Communications (24 January 2024): AAS 116 (2024), 261-266; Francis, Address to the G7 Session on Artificial intelligence: “An exciting and fearsome tool” (14 June 2024): AAS 116 (2024), 866-875; International Theological Commission, Quo vadis, humanitas? Thinking about Christian anthropology in the face of some scenarios on the future of humanity (9 February 2026); Message for the 60th World Day of Social Communications (24 January 2026): L’Osservatore Romano, 24 January 2026, 2-3.    
 [^124]: Cf. Dicastery for the Doctrine of the Faith – Dicastery for Culture and Education, Note Antiqua et Nova (14 January 2025), 96: AAS 117 (2025), 201.    
 [^125]: Francis, Address to Participants at the Meeting of the “Minerva Dialogues” promoted by the Dicastery for Culture and Education (27 March 2023): AAS 115 (2023), 465.    
 [^126]: Cf. Dicastery for the Doctrine of the Faith – Dicastery for Culture and Education, Note Antiqua et Nova (14 January 2025), 41: AAS 117 (2025), 178.    
@@ -2228,7 +2228,7 @@ Given in Rome, at Saint Peter’s, on 15 May, in the year 2026, the second of my
 [^145]: Benedict XVI, Message for the 47th World Day of Social Communications (24 January 2013): AAS 105 (2013), 183.    
 [^146]: Francis, Address on the occasion of the Conferral of the rank of Knight and Dame of the Grand Cross of the Pian Order to Mr Philip Pullella and Ms Valentina Alazraki (13 November 2021): L’Osservatore Romano, 13 November 2021, 12.    
 [^147]: Cf. Plato, Letter VII, 344b-c: ed. Souilhé, XIII/1, Paris 1931 ( CUF, Série grecque 63), 54.    
-[^148]: Cf. Address to the Participants in the Conference “The Dignity of Children and Adolescents in the Age of Artificial Intelligence” (13 November 2025): L’Osservatore Romano, 13 November 2025, 3.    
+[^148]: Cf. Address to the Participants in the Conference “The Dignity of Children and Adolescents in the Age of Artificial intelligence” (13 November 2025): L’Osservatore Romano, 13 November 2025, 3.    
 [^149]: Cf. Address to the members of the Advisory Board of the RCS Academy (7 November 2025): L’Osservatore Romano 7 November 2025, 4.    
 [^150]: Saint John Paul II, Encyclical Letter Laborem Exercens (14 September 1981), 3: AAS 73 (1981), 584.    
 [^151]: Cf. Francis, Encyclical Letter Laudato Si ’ (24 May 2015), 128: AAS 107 (2015), 898.    
@@ -2292,13 +2292,13 @@ Given in Rome, at Saint Peter’s, on 15 May, in the year 2026, the second of my
 [^209]: Cf. Homily of the Mass during the Night (24 December 2025): L’Osservatore Romano, 27 December 2025, 2.    
 [^210]: P. de Bérulle, Discours de l’état et des grandeurs de Jésus, Discours IV, Unité de Dieu en l’incarnation: Œuvres complètes, Paris 1856, col. 218.    
 [^211]: Ibid .    
-[^212]: Cf. Address to the Conference “Artificial Intelligence and Care of Our Common Home” (5 December 2025): L’Osservatore Romano, 5 December 2025, 2.    
+[^212]: Cf. Address to the Conference “Artificial intelligence and Care of Our Common Home” (5 December 2025): L’Osservatore Romano, 5 December 2025, 2.    
 [^213]: Benedict XVI, Encyclical Letter Deus Caritas Est (25 December 2005), 14: AAS 98 (2006), 228.    
 [^214]: Saint Augustine, Sermons, 272: In die Pentecostes ad infantes de sacramento: PL 38, Paris 1865, col. 1247.    
 [^215]: Benedict XVI, Homily at the Mass of the Lord’s Supper (21 April 2011): AAS 103 (2011), 321.    
 [^216]: [*Address to the Roma Curia for the Exchange of Christmas Greetings*](https://www.vatican.va/content/leo-xiv/en/speeches/2025/december/documents/20251222-curia-romana.html) (22 December 2025): L’Osservatore Romano, 22 December 2025, 6-7.    
 [^217]: Cf. above, nos. 11-14.    
-[^218]: Cf. [*Address to the Conference “The Dignity of Children and Adolescents in the Age of Artificial Intelligence”*](https://www.vatican.va/content/leo-xiv/en/speeches/2025/november/documents/20251113-fondazione-infanzia-adolescenza.html) (13 November 2025): L’Osservatore Romano, 13 November 2025, 3.    
+[^218]: Cf. [*Address to the Conference “The Dignity of Children and Adolescents in the Age of Artificial intelligence”*](https://www.vatican.va/content/leo-xiv/en/speeches/2025/november/documents/20251113-fondazione-infanzia-adolescenza.html) (13 November 2025): L’Osservatore Romano, 13 November 2025, 3.    
 [^219]: Cf. Benedict XVI, Encyclical Letter [*Caritas in Veritate*](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html) (29 June 2009), 34: AAS 101 (2009), 668-670.    
 [^220]: Francis, Apostolic Exhortation [*Laudate Deum*](https://www.vatican.va/content/francesco/en/apost_exhortations/documents/20231004-laudate-deum.html) (4 October 2023), 67: AAS 115 (2023), 1059.    
 [^221]: Cf. [*Angelus on the Solemnity of the Epiphany*](https://www.vatican.va/content/leo-xiv/en/angelus/2026/documents/20260106-angelus.html) (6 January 2026): L’Osservatore Romano, 7 January 2026, 3.    
