@@ -38,8 +38,8 @@ TOCLINES = [
     """  C3. TECHNOLOGY & DOMINANCE"""             , # Chapter Three: Technology and Dominance. The Grandeur of Humanity in Light of the Promises of AI
     """   A. Technocratic paradigm & power"""      , # The technocratic paradigm and digital power
     """   B. Artificial intelligence"""            , # Artificial intelligence
-    """    1. AI requires vigilance"""             , # A valuable tool that requires vigilance
-    """    2. Responsibility of AI"""              , # Responsibility, transparency and the governance of AI
+    """    1. Ai requires vigilance"""             , # A valuable tool that requires vigilance
+    """    2. Responsibility of Ai"""              , # Responsibility, transparency and the governance of AI
     """   C. What must not be lost"""              , # What must not be lost
     """    1. Trans- and post-humanism"""          , # Underlying narratives: transhumanism and posthumanism
     """    2. The heart & grandeur"""              , # The limit, the heart and the grandeur of the human person

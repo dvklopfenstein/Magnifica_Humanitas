@@ -38,8 +38,8 @@ TOCLINES = [
     """  C3. TECNICA E DOMINIO"""                       , # Capitolo Terzo: Tecnica e Dominio. La Grandezza della Persona Umana Davanti alle Promesse dell’IA
     """   A. Paradigma tecnocratico e potere"""         , # Il paradigma tecnocratico e il potere digitale
     """   B. L’intelligenza artificiale"""              , # L’intelligenza artificiale
-    """    1. IA richiede attenzione"""                 , # Un aiuto prezioso che richiede attenzione
-    """    2. Responsabilità dell’IA"""                 , # Responsabilità, trasparenza e governo dell’IA
+    """    1. iA richiede attenzione"""                 , # Un aiuto prezioso che richiede attenzione
+    """    2. Responsabilità dell’iA"""                 , # Responsabilità, trasparenza e governo dell’IA
     """   C. Ciò che non possiamo perdere"""            , # Ciò che non possiamo perdere
     """    1. trans- e post-umanesimo"""                , # Narrazioni di fondo: transumanesimo e postumanesimo
     """    2. Il cuore e la grandezza"""                , # Il limite, il cuore, la grandezza dell’essere umano
