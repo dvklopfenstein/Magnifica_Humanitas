@@ -1,5 +1,5 @@
 # [Remaining human in the age of Ai](https://www.vaticannews.va/en/pope/news/2026-05/encyclical-magnifica-humanitas-editorial-tornielli-ai-pope-leo.html)
-Remaining human in the age of Artificial Intelligence: [***Magnifica Humanitas***](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
+Remaining human in the age of Artificial intelligence: [***Magnifica Humanitas***](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
 
 *[**Truly Know**](#know-his-teachings) Pope Leo XIV's social teachings* (+42,000 words)
 using the [Anki](https://apps.ankiweb.net/) flashcard system

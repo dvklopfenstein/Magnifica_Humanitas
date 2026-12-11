@@ -177,7 +177,7 @@ the second of my Pontificate.
 
 ```
 Safeguarding the Human Person
-in the Time of Artificial Intelligence.
+in the Time of Artificial intelligence.
 ```
 
 ### SOCIAL JUSTICE
