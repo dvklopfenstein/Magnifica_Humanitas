@@ -46,11 +46,11 @@ IN THE TIME OF ARTIFICIAL INTELLIGENCE
         * (77-81; 40) [The principle of social justice](#the-principle-of-social-justice)
     * (82-85; 47) [Integral human development](#integral-human-development)
     * (86-89; 51) [An examen for the Church](#an-examen-for-the-church)
-* (90-91; [AUDIO](https://www.vaticannews.va/en/podcast/magnifica-humanitas/2026/06/magnifica-humanitas-chapter-three.html)) [**CHAPTER THREE: TECHNOLOGY AND DOMINANCE; THE GRANDEUR OF HUMANITY IN LIGHT OF THE PROMISES OF AI**](#chapter-three-technology-and-dominance-the-grandeur-of-humanity-in-light-of-the-promises-of-ai)
+* (90-91; [AUDIO](https://www.vaticannews.va/en/podcast/magnifica-humanitas/2026/06/magnifica-humanitas-chapter-three.html)) [**CHAPTER THREE: TECHNOLOGY AND DOMINANCE; THE GRANDEUR OF HUMANITY IN LIGHT OF THE PROMISES OF Ai**](#chapter-three-technology-and-dominance-the-grandeur-of-humanity-in-light-of-the-promises-of-ai)
     * (92-96; 2) [The technocratic paradigm and digital power](#the-technocratic-paradigm-and-digital-power)
     * (97-99; 6) [Artificial intelligence](#artificial-intelligence)
         * (100-101; 9) [A valuable tool that requires vigilance](#a-valuable-tool-that-requires-vigilance)
-        * (102-111; 12) [Responsibility, transparency and the governance of AI](#responsibility-transparency-and-the-governance-of-ai)
+        * (102-111; 12) [Responsibility, transparency and the governance of Ai](#responsibility-transparency-and-the-governance-of-ai)
     * (112-114; 22) [What must not be lost](#what-must-not-be-lost)
         * (115-117; 25) [Underlying narratives: transhumanism and posthumanism](#underlying-narratives-transhumanism-and-posthumanism)
         * (118-126; 28) [The limit, the heart, the grandeur of the human person](#the-limit-the-heart-and-the-grandeur-of-the-human-person)
@@ -157,7 +157,7 @@ I therefore wish to add my own voice to this living tradition, invoking the help
 ### The *res novae* of our time
 
 <!-- p4  05:20 BEGIN::RESNOVAE:: Social Teaching dynamically updated for world transformation due to tech power -->
-<a id=p004_intro_resnov>4</a>. While Leo XIII spoke in his time of “new things” (rerum novarum), today we cannot limit ourselves simply to repeating his insightful teachings. Instead, we must ask God for the wisdom to interpret the great trends of our time, particularly technological advances. In recent years, it has become increasingly evident how rapidly and profoundly digitalization, artificial intelligence (AI) and robotics are transforming our world. Technology should not be considered, in itself, as a force antagonistic to humanity. On the contrary, it has formed part of our history since the beginning as “a profoundly human reality, linked to the autonomy and freedom of man.”[^5] Over the centuries, technological development has significantly improved the living conditions of humanity. At the same time, each phase of progress has also revealed the ambiguity of tools that can cause harm when not oriented toward the good. Today, however, we find ourselves facing a new situation. The power and prevalence of emerging technologies are interwoven into the fabric of daily life, shaping decision-making processes and deeply affecting the collective imagination: “Never has humanity had such power over itself.”[^6] New technologies open up a horizon extending in directions that are imaginable but not yet fully predictable. This complicates the assessment of their potential impact and the long-term effects they may have on both the dignity of individuals and the common good.
+<a id=p004_intro_resnov>4</a>. While Leo XIII spoke in his time of “new things” (rerum novarum), today we cannot limit ourselves simply to repeating his insightful teachings. Instead, we must ask God for the wisdom to interpret the great trends of our time, particularly technological advances. In recent years, it has become increasingly evident how rapidly and profoundly digitalization, artificial intelligence (Ai) and robotics are transforming our world. Technology should not be considered, in itself, as a force antagonistic to humanity. On the contrary, it has formed part of our history since the beginning as “a profoundly human reality, linked to the autonomy and freedom of man.”[^5] Over the centuries, technological development has significantly improved the living conditions of humanity. At the same time, each phase of progress has also revealed the ambiguity of tools that can cause harm when not oriented toward the good. Today, however, we find ourselves facing a new situation. The power and prevalence of emerging technologies are interwoven into the fabric of daily life, shaping decision-making processes and deeply affecting the collective imagination: “Never has humanity had such power over itself.”[^6] New technologies open up a horizon extending in directions that are imaginable but not yet fully predictable. This complicates the assessment of their potential impact and the long-term effects they may have on both the dignity of individuals and the common good.
 
 <!-- p5  07:30 BEGIN::RESNOVAE:: we face technological dominance over the whole of humanity and earth -->
 <a id=p005_intro_resnov>5</a>. It now falls to us to face the challenges of our time with clarity of thought and responsibility. It is necessary to establish adequate regulatory tools capable of upholding justice and curbing the distorting effects of technological power. Nevertheless, the issue is not limited to regulation. As Pope Francis warned, we must realistically ask ourselves who holds this power today and how they use it: “It must also be recognized that nuclear energy, biotechnology, information technology, knowledge of our own DNA, and many other abilities which we have acquired… have given those with the knowledge, and especially the economic resources to use them, an impressive dominance over the whole of humanity and the entire world.”[^7] In the past, it was largely up to the State to guide and direct innovation. Today, however, the main drivers of development are private, often transnational, parties that are endowed with resources and the capacity to intervene that surpass those of many Governments. Technological power thus takes on an unprecedented, predominantly “private” aspect, which makes it even more challenging to discern, govern and direct such power toward the common good.
@@ -169,7 +169,7 @@ I therefore wish to add my own voice to this living tradition, invoking the help
 ### Two biblical images
 
 <!-- p7  10:35 BEGIN::2IMAGES:: Building a Tower of Babel to best God -->
-<a id=p007_intro_twoimgs>7</a>. In order to answer these questions and discern how to navigate responsibly the era of AI,
+<a id=p007_intro_twoimgs>7</a>. In order to answer these questions and discern how to navigate responsibly the era of Ai,
 I would like to bring to mind two scenes from the Bible:
 the construction of the Tower of Babel (cf. Gen 11:1-9) and
 the rebuilding of the walls of Jerusalem (cf. Neh 2–6).<!--
@@ -680,11 +680,11 @@ Only to the extent that we are open to the action of the Holy Spirit will these 
 In this way, the Church will be able to bear credible witness to society that seeking the common good together, with shared responsibility and fraternity, is not a utopia, but a real possibility.[^117]
 
 <!-- ================================================================================================ -->
-<!-- CHAPTER THREE: TECHNOLOGY AND DOMINANCE; THE GRANDEUR OF HUMANITY IN LIGHT OF THE PROMISES OF AI -->
+<!-- CHAPTER THREE: TECHNOLOGY AND DOMINANCE; THE GRANDEUR OF HUMANITY IN LIGHT OF THE PROMISES OF Ai -->
 <!-- ================================================================================================ -->
-## CHAPTER THREE: TECHNOLOGY AND DOMINANCE; THE GRANDEUR OF HUMANITY IN LIGHT OF THE PROMISES OF AI
+## CHAPTER THREE: TECHNOLOGY AND DOMINANCE; THE GRANDEUR OF HUMANITY IN LIGHT OF THE PROMISES OF Ai
 
-<!-- p0 00:25 Ch3:: TECHNOLOGY AND DOMINANCE; THE GRANDEUR OF HUMANITY IN LIGHT OF THE PROMISES OF AI ---- -->
+<!-- p0 00:25 Ch3:: TECHNOLOGY AND DOMINANCE; THE GRANDEUR OF HUMANITY IN LIGHT OF THE PROMISES OF Ai ---- -->
 <!-- p90 00:25 Ch3::INTRO -->
 <a id=p090_ch3>90</a>. Having recalled the principles that shine a light on Social Doctrine, I would now like to focus on certain challenges that profoundly shape our way of living today.  The biblical image accompanying these reflections is that of a building project. On the one hand, there is the Tower of Babel, where collective effort follows a plan that dominates and ultimately dehumanizes (cf. Gen 11:1-9). On the other hand, there are the ruins of Jerusalem, which under Nehemiah’s direction are rebuilt piece by piece as a project of shared responsibility (cf. Neh 2–6). We are called to reflect on the great “construction sites” of our era and ask: What are we building? As technological development rapidly transforms languages, relationships, institutions and forms of power, we believers must and can choose which projects to work on and in what manner, so as to safeguard and value the grandeur of humanity that has been given to us as a gift. This is a choice not only for our future but also for our present, since artificial intelligence and other emerging technologies are already part of our daily lives.
 
@@ -718,27 +718,27 @@ For this reason, technological progress — valuable in itself — requires care
 <a id=p096_ch3_tech>96</a>. Faced with this concentration of power in the digital world, the criteria for judgment and discernment in this new situation are the noble principles of Social Doctrine: the inalienable dignity of the human person, the common good, the universal destination of goods, subsidiarity, solidarity and social justice. They demand that we assess whether the power of digital infrastructures and algorithms truly fosters participation and responsibility, protects the vulnerable, ensures fair access to opportunities and remains directed toward the good of all. On this basis, we can now examine more closely what artificial intelligence is, the possibilities it opens up and the risks it entails.
 
 <!-- ------------------------------------------------------------------------------------ -->
-<!-- Ch3 B<2 AI ========================================================================= -->
+<!-- Ch3 B<2 Ai ========================================================================= -->
 ### Artificial intelligence
 
-<!-- p97  06:27 Ch3::AI::INTRO -->
+<!-- p97  06:27 Ch3::Ai::INTRO -->
 <a id=p097_ch3_AI>97</a>. It is not my intention here to offer a comprehensive treatment of artificial intelligence, nor to give an overview of the extensive relevant literature, since authoritative contributions already exist, including within the ecclesial context.[^123]  I limit myself to recalling a few essential elements for a moral and social discernment that safeguards the primacy of the human person, in order to ensure that it will always be human intelligence, with its conscience and freedom, that guides technical innovations and responsibly determines their use and limits.
 
-<!-- p98  07:05 Ch3::AI::INTRO -->
+<!-- p98  07:05 Ch3::Ai::INTRO -->
 <a id=p098_ch3_AI>98</a>. It is appropriate to preface this discussion with two considerations.
-First, any statement regarding AI risks becoming quickly outdated, given the remarkable pace at which these systems are developing.
+First, any statement regarding Ai risks becoming quickly outdated, given the remarkable pace at which these systems are developing.
 Second, all of us, including those who design them, possess only a limited understanding of their actual functioning.
 Indeed, <!--
-Qp98b2: Why are the --> current AI systems are more “cultivated” than “built,” <!--
+Qp98b2: Why are the --> current Ai systems are more “cultivated” than “built,” <!--
 A: --> for developers do not directly design every detail, but instead create a framework within which the intelligence “grows.” <!--
-Qp98b3: What is the result of AI systems being more "cultivated" than "built?"
+Qp98b3: What is the result of Ai systems being more "cultivated" than "built?"
 A: --> As a result, fundamental scientific aspects — such as the internal representations and computational processes of these systems — remain, at present, unknown.
 There thus <!--
 Qp98b4: What -->emerges an urgent need for a twofold commitment: <!-- regarding artificial intelligence?
 A: --> on the one hand, a deepening of scientific research; on the other, the exercise of moral and spiritual discernment.
 
-<!-- p99  08:00 Ch3::AI::INTRO -->
-<a id=p099_ch3_AI>99</a>. It is not possible to provide a single, comprehensive definition of AI.
+<!-- p99  08:00 Ch3::Ai::INTRO -->
+<a id=p099_ch3_AI>99</a>. It is not possible to provide a single, comprehensive definition of Ai.
 What can be stated, however, is that we must avoid the misconception of equating this type of “intelligence” with that of human beings.
 These systems <!--
 Qp99b2: Artificial intelligence --> merely imitate certain functions of <!-- what?
@@ -762,11 +762,11 @@ A: --> allow themselves to be shaped by life and grow over time through choices,
 Qp99b9: --> Rather, it <!-- (artificial intelligence) --> is a form of <!-- what?
 A: --> statistical adaptation based on data and feedback, which can be very effective, but does not imply inner growth.
 
-<!-- Ch3 B.1 AI::TOOL --- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  -->
+<!-- Ch3 B.1 Ai::TOOL --- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  -->
 #### A valuable tool that requires vigilance
 
-<!-- p100 09:45 Ch3::AI::TOOL -->
-<a id=p100_ch3_AI>100</a>. In light of what has been said, we can better understand why AI can be a valuable tool and, at the same time, why it calls for a measured and vigilant approach.
+<!-- p100 09:45 Ch3::Ai::TOOL -->
+<a id=p100_ch3_AI>100</a>. In light of what has been said, we can better understand why Ai can be a valuable tool and, at the same time, why it calls for a measured and vigilant approach.
 In recent years, its private use has expanded significantly, prompting growing reflection on both the opportunities it offers and the risks tied to its rapid spread.<!--
 Qp100b2: --> In personal use, <!-- what --> three aspects <!-- of artificial intelligence --> in particular deserve careful consideration: <!--
 A: --> the ease with which results are obtained, the impression of objectivity and the simulation of human communication.<!--
@@ -781,13 +781,13 @@ A: --> genuine relationships, but only their appearance. <!--
 Qp100b7: --> The artificial imitation of care or support can become particularly risky when it enters contexts where real relationships and emotional bonds are lacking. Here, the danger is not so much that a person may believe they are communicating with another person, but rather <!-- what?
 A: --> that they may gradually lose the very desire to form genuine human connections.
 
-<!-- p101 11:45 Ch3::AI::TOOL -->
-<a id=p101_ch3_AI>101</a>. Broadening our perspective to the use of AI in society, we see that
+<!-- p101 11:45 Ch3::Ai::TOOL -->
+<a id=p101_ch3_AI>101</a>. Broadening our perspective to the use of Ai in society, we see that
 it is now embedded in decision-making processes across many sectors and at multiple levels: in communication, management and control.
 The gains in efficiency and the potential to improve certain services are clear,
 yet rapidly and uncritically adopting them exposes us to a range of risks,
 including the tendency to overlook the environmental impact.
-Current AI systems require enormous amounts of energy and water,
+Current Ai systems require enormous amounts of energy and water,
 significantly influencing carbon dioxide emissions,
 and place heavy demands on natural resources.
 As their complexity increases, especially in the case of large language models,
@@ -795,42 +795,42 @@ the need for computing power and storage capacity grows too,
 which requires an extensive network of machines, cables, data centers and energy-intensive infrastructure.
 For this reason, it is essential to develop more sustainable technological solutions that reduce environmental impact and help protect our common home.[^124]
 
-<!-- Ch3 B.2 AI::GOVERNANCE  -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  -->
-#### Responsibility, transparency and the governance of AI
+<!-- Ch3 B.2 Ai::GOVERNANCE  -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  -->
+#### Responsibility, transparency and the governance of Ai
 
-<!-- p102 12:00 Ch3::AI::GOVERNANCE -->
-<a id=p102_ch3_AI>102</a>. The use of AI is never a purely technical matter: when it enters processes that affect people’s lives, it touches on rights, opportunities, status and freedom. Important and sensitive decisions — concerning employment, credit, access to public services or even a person’s reputation — risk being fully delegated to automated systems that do not know “compassion, mercy, forgiveness, and above all, the hope that people are able to change,”[^125] and can therefore give rise to new forms of exclusion. There are clearly harmful uses, such as the manipulation of information or violations of privacy. Yet there is also a subtler danger, for when AI systems present themselves as neutral and objective, they end up reflecting and reinforcing the stereotypes or ideological bias of their designers and developers.
+<!-- p102 12:00 Ch3::Ai::GOVERNANCE -->
+<a id=p102_ch3_AI>102</a>. The use of Ai is never a purely technical matter: when it enters processes that affect people’s lives, it touches on rights, opportunities, status and freedom. Important and sensitive decisions — concerning employment, credit, access to public services or even a person’s reputation — risk being fully delegated to automated systems that do not know “compassion, mercy, forgiveness, and above all, the hope that people are able to change,”[^125] and can therefore give rise to new forms of exclusion. There are clearly harmful uses, such as the manipulation of information or violations of privacy. Yet there is also a subtler danger, for when Ai systems present themselves as neutral and objective, they end up reflecting and reinforcing the stereotypes or ideological bias of their designers and developers.
 
-<!-- p103 13:55 Ch3::AI::GOVERNANCE -->
+<!-- p103 13:55 Ch3::Ai::GOVERNANCE -->
 <a id=p103_ch3_AI>103</a>. Indeed, entrusting an algorithm in practice with the power to select who is worthy or not, without anyone bearing responsibility for that judgment, is to hand over the task of redefining the boundaries of human possibilities. In this process, political responsibility is also lost, not just empathy toward those excluded, which can, after all, be simulated. The exclusion of the vulnerable becomes cloaked in a veneer of neutrality and objectivity, against which it becomes difficult to raise objections. In this way, injustice goes unnoticed, and compassion, mercy and forgiveness — understood not as mere appearances but as real political actions — gradually disappear from view.
 
-<!-- p104 14:40 Ch3::AI::GOVERNANCE -->
-<a id=p104_ch3_AI>104</a>. From this follows a simple but compelling consequence: we cannot consider AI to be morally neutral. In reality, every technical tool embodies choices and priorities through what it measures, ignores and optimizes, and how it classifies people and situations. If a system is designed or used in a way that treats some lives as less worthy, or excludes them without the possibility of appeal, then it is not merely a tool “to be used well,” since it has already introduced criteria that contradict the inalienable dignity of the human person. For this reason, ethical discernment cannot be limited to asking whether we are using a system for good or bad purposes; it must also examine how that system is designed and what vision of the human person and society is embedded in the data and models that guide it.[^126]
+<!-- p104 14:40 Ch3::Ai::GOVERNANCE -->
+<a id=p104_ch3_AI>104</a>. From this follows a simple but compelling consequence: we cannot consider Ai to be morally neutral. In reality, every technical tool embodies choices and priorities through what it measures, ignores and optimizes, and how it classifies people and situations. If a system is designed or used in a way that treats some lives as less worthy, or excludes them without the possibility of appeal, then it is not merely a tool “to be used well,” since it has already introduced criteria that contradict the inalienable dignity of the human person. For this reason, ethical discernment cannot be limited to asking whether we are using a system for good or bad purposes; it must also examine how that system is designed and what vision of the human person and society is embedded in the data and models that guide it.[^126]
 
-<!-- p105 15:35 Ch3::AI::GOVERNANCE -->
-<a id=p105_ch3_AI>105</a>. For AI to respect human dignity and truly serve the common good, responsibility must be clearly defined at every stage: from those who design and develop these systems to those who use them and rely on them for concrete decisions. In many cases, however, the internal processes leading to a result remain opaque, making it harder to assign responsibility and correct errors. This is where accountability becomes crucial: the possibility of identifying who must “account” for decisions, justify them, monitor them, and, when necessary, challenge them and remedy any harm caused.[^127]
+<!-- p105 15:35 Ch3::Ai::GOVERNANCE -->
+<a id=p105_ch3_AI>105</a>. For Ai to respect human dignity and truly serve the common good, responsibility must be clearly defined at every stage: from those who design and develop these systems to those who use them and rely on them for concrete decisions. In many cases, however, the internal processes leading to a result remain opaque, making it harder to assign responsibility and correct errors. This is where accountability becomes crucial: the possibility of identifying who must “account” for decisions, justify them, monitor them, and, when necessary, challenge them and remedy any harm caused.[^127]
 
-<!-- p106 16:15 Ch3::AI::GOVERNANCE -->
-<a id=p106_ch3_AI>106</a>. Calling for prudence, rigorous evaluation and even, at times, a slower pace in adopting AI does not mean opposing progress; instead, it is an exercise of responsible care for the human family.
+<!-- p106 16:15 Ch3::Ai::GOVERNANCE -->
+<a id=p106_ch3_AI>106</a>. Calling for prudence, rigorous evaluation and even, at times, a slower pace in adopting Ai does not mean opposing progress; instead, it is an exercise of responsible care for the human family.
 This need is all the more urgent given the frequent imbalance between the speed of technological growth and the slower development of awareness, norms, safeguards and institutions capable of governing its effects.
 It is not enough to invoke ethics in the abstract;
 robust legal frameworks, independent oversight, informed users and a political system that does not abdicate its responsibility are required.
 Otherwise, change will be governed only by technocratic thinking and presented as necessary and inevitable,
 ultimately imposing rules shaped by those who control data, infrastructure and computing power.
 
-<!-- p107 17:10 Ch3::AI::GOVERNANCE -->
-<a id=p107_ch3_AI>107</a>. We cannot be satisfied with merely calling for the moralization of machines — the so-called “alignment” of AI with human values — without also having the courage to insist on a further condition: the possibility of openly discussing the ethical frameworks involved and subjecting them to shared standards of social justice. Otherwise, those who control AI will impose their own moral vision, which will become the invisible infrastructure of these systems. A more moral AI is not enough if that morality is determined by a few. What is needed is a more active political involvement that is capable of slowing things down when everything is accelerating, and of protecting the opportunities for communities still to be able to participate and ask questions.
+<!-- p107 17:10 Ch3::Ai::GOVERNANCE -->
+<a id=p107_ch3_AI>107</a>. We cannot be satisfied with merely calling for the moralization of machines — the so-called “alignment” of Ai with human values — without also having the courage to insist on a further condition: the possibility of openly discussing the ethical frameworks involved and subjecting them to shared standards of social justice. Otherwise, those who control Ai will impose their own moral vision, which will become the invisible infrastructure of these systems. A more moral Ai is not enough if that morality is determined by a few. What is needed is a more active political involvement that is capable of slowing things down when everything is accelerating, and of protecting the opportunities for communities still to be able to participate and ask questions.
 
-<!-- p108 18:00 Ch3::AI::GOVERNANCE -->
-<a id=p108_ch3_AI>108</a>. In fact, as with every major technological shift, AI tends to amplify the power of those who already possess economic resources, expertise and access to data. In light of the common good and the universal destination of goods, this raises serious concerns, since small but highly influential groups can shape information and consumption patterns, influence democratic processes and steer economic dynamics to their own advantage, undermining social justice and solidarity among peoples. For this reason, it is essential that the use of AI, especially when it touches on public goods and fundamental rights, be guided by clear criteria and effective oversight, grounded in participation and subsidiarity. Communities and intermediary organizations must not be reduced to passive recipients of decisions made elsewhere; they must be able to contribute to discernment and oversight. Moreover, ownership of data cannot be left solely in private hands but must be appropriately regulated. Data is the product of many contributors and should not be treated as something to be sold off or entrusted to a select few.
+<!-- p108 18:00 Ch3::Ai::GOVERNANCE -->
+<a id=p108_ch3_AI>108</a>. In fact, as with every major technological shift, Ai tends to amplify the power of those who already possess economic resources, expertise and access to data. In light of the common good and the universal destination of goods, this raises serious concerns, since small but highly influential groups can shape information and consumption patterns, influence democratic processes and steer economic dynamics to their own advantage, undermining social justice and solidarity among peoples. For this reason, it is essential that the use of Ai, especially when it touches on public goods and fundamental rights, be guided by clear criteria and effective oversight, grounded in participation and subsidiarity. Communities and intermediary organizations must not be reduced to passive recipients of decisions made elsewhere; they must be able to contribute to discernment and oversight. Moreover, ownership of data cannot be left solely in private hands but must be appropriately regulated. Data is the product of many contributors and should not be treated as something to be sold off or entrusted to a select few.
 It is necessary to think creatively in order to manage data as a common or shared good, in a spirit of participation, as Saint John Paul II already suggested regarding collective goods.[^128]
 
-<!-- p109 19:29 Ch3::AI::GOVERNANCE -->
-<a id=p109_ch3_AI>109</a>. The principles of Social Doctrine offer a framework for understanding this new reality. In a world where data, computational resources and regulatory influence remain in the hands of a few, to speak of the common good means exposing this new form of epistemic, economic and political asymmetry and naming the new monopolies of AI. To speak of the universal destination of goods means finding ways of ensuring universal access to both technologies and the education needed to use them. To speak of subsidiarity calls for protecting the ability of communities to make choices and corrections, rather than confining their role to mere oversight after the standards have been set elsewhere. To speak of solidarity obliges us to recognize the hidden, often exploited workers, who sustain algorithmic systems. To speak of justice requires questioning the global distribution of power that decides who in fact can train these models and who is merely subjected to them. Likewise, it means acknowledging that social justice is not only a goal to be safeguarded after technologies are deployed, but a condition that must shape their very design from the outset.
+<!-- p109 19:29 Ch3::Ai::GOVERNANCE -->
+<a id=p109_ch3_AI>109</a>. The principles of Social Doctrine offer a framework for understanding this new reality. In a world where data, computational resources and regulatory influence remain in the hands of a few, to speak of the common good means exposing this new form of epistemic, economic and political asymmetry and naming the new monopolies of Ai. To speak of the universal destination of goods means finding ways of ensuring universal access to both technologies and the education needed to use them. To speak of subsidiarity calls for protecting the ability of communities to make choices and corrections, rather than confining their role to mere oversight after the standards have been set elsewhere. To speak of solidarity obliges us to recognize the hidden, often exploited workers, who sustain algorithmic systems. To speak of justice requires questioning the global distribution of power that decides who in fact can train these models and who is merely subjected to them. Likewise, it means acknowledging that social justice is not only a goal to be safeguarded after technologies are deployed, but a condition that must shape their very design from the outset.
 
-<!-- p110 21:00 Ch3::AI::GOVERNANCE -->
+<!-- p110 21:00 Ch3::Ai::GOVERNANCE -->
 <a id=p110_ch3_AI>110</a>. Finally, I would like to employ the expression “to disarm,” which is close to my heart.
-Disarming AI means freeing it from the mentality of “armed” competition,
+Disarming Ai means freeing it from the mentality of “armed” competition,
 which today is not limited simply to the military context,
 but is also an economic and cognitive phenomenon.
 This entails a race for ever more powerful algorithms and larger datasets,
@@ -841,10 +841,10 @@ It means freeing technology from monopolistic control and opening it to discussi
 therefore making it human-friendly and restoring it to the plurality of human cultures and ways of life.
 Our task today is not only ethical or technical.
 It is ecological in the deepest sense, for it concerns a new dimension of our common home.
-AI is already an environment in which we are immersed, as well as a force with which we must engage.
+Ai is already an environment in which we are immersed, as well as a force with which we must engage.
 For this reason, merely regulating it is insufficient; it must be disarmed, welcoming and accessible.
 
-<!-- p111 22:05 Ch3::AI::GOVERNANCE -->
+<!-- p111 22:05 Ch3::Ai::GOVERNANCE -->
 <a id=p111_ch3_AI>111</a>. I wish to address a special appeal to those who develop artificial intelligence. In one sense, technological innovation can represent human participation in the divine act of creation. Developers, therefore, bear a particular ethical and spiritual responsibility, for every design choice reflects a vision of humanity. Just as the creator of an artistic or literary work must consider the values it conveys, so developers are called to embed values in their projects with due seriousness: with transparency, responsibility toward affected communities and careful attention to ensuring that what is being cultivated is a genuine good.
 
 <!-- ------------------------------------------------------------------------------------ -->
@@ -852,7 +852,7 @@ For this reason, merely regulating it is insufficient; it must be disarmed, welc
 ### What must not be lost
 
 <!-- p112 22:50 Ch3::LOST::INTRO -->
-<a id=p112_ch3_must>112</a>. Having considered the issues of responsibility and governance of AI, we must now return to our central question: what does it mean to safeguard our humanity? The risk extends beyond the misuse of certain technologies. More gravely, the pervasive technocratic paradigm in which we are immersed, and that is amplified by the digital revolution and AI, threatens to normalize an anti-human vision. In that vision, the fullness of life is equated with having more, reducing weakness, eliminating uncertainty and exerting total control. When efficiency becomes the ultimate measure of value, human beings are tempted to see themselves as a project to be optimized rather than as persons called to relationship and communion.
+<a id=p112_ch3_must>112</a>. Having considered the issues of responsibility and governance of Ai, we must now return to our central question: what does it mean to safeguard our humanity? The risk extends beyond the misuse of certain technologies. More gravely, the pervasive technocratic paradigm in which we are immersed, and that is amplified by the digital revolution and Ai, threatens to normalize an anti-human vision. In that vision, the fullness of life is equated with having more, reducing weakness, eliminating uncertainty and exerting total control. When efficiency becomes the ultimate measure of value, human beings are tempted to see themselves as a project to be optimized rather than as persons called to relationship and communion.
 
 <!-- p113 23:40 Ch3::LOST::INTRO -->
 <a id=p113_ch3_must>113</a>. In reality, elevating any single dimension of human existence to an absolute is always a mistake. Indeed, disorder does not arise only from scarcity; even unchecked growth can give rise to impoverishment. In an ecosystem, balance is disrupted when one species expands at the expense of others; in human life, something similar occurs when one faculty claims to be the measure of everything. Thus, intelligence, when absolutized, overshadows other essential dimensions of life, such as affection, the will, commitment and relationships. Similarly, technical power, if left unbalanced, does not make us more capable; it makes us more isolated and more vulnerable to being dominated and excluded. This critical point does not oppose intelligence, but serves as a reminder that when intelligence becomes self-referential, its true purpose of serving life and the human person is lost.
@@ -941,11 +941,11 @@ To renounce this adventure, both tragic and splendid, in the name of a presumed 
 
 <!-- p129 40:05 Ch3::TWO_LOVES -->
 <a id=p129_ch3_must>129</a>. Christian humanism does not reject science or technology, but embraces them with gratitude and realism, and grounds them within a higher vocation. The creative intelligence of humanity is a gift that can alleviate suffering and open up new possibilities, but it must remain ordered toward the common good, justice, the care of the vulnerable and creation. In this sense, the true alternative is not between enthusiasm and fear, but between two paths of development: a progress that serves individuals and peoples, or a progress that subjects them to the mentality of power.
-Ultimately, the key question remains the one posed by Saint John Paul II: does AI “make human life on earth ‘more human’ in every aspect of that life? Does it make it more worthy of man?”[^138] If the answer is yes, then we can recognize it as an opportunity to be embraced responsibly, on a path of patient, shared reconstruction, akin to the rebuilding of Jerusalem narrated in the Book of Nehemiah.
+Ultimately, the key question remains the one posed by Saint John Paul II: does Ai “make human life on earth ‘more human’ in every aspect of that life? Does it make it more worthy of man?”[^138] If the answer is yes, then we can recognize it as an opportunity to be embraced responsibly, on a path of patient, shared reconstruction, akin to the rebuilding of Jerusalem narrated in the Book of Nehemiah.
 If, however, power grows while the heart withers and human bonds fray, then we are faced with a new form of Babel — a construction that is grandiose, yet fundamentally dehumanizing.
 
 <!-- p130 41:32 Ch3::TWO_LOVES -->
-<a id=p130_ch3_must>130</a>. Questioning this alternative path of progress and how we interpret and live it is ultimately a matter of examining our own hearts. The way we understand and shape relationships, work and institutions, in practice reveals our fundamental values. In the end, it all stems from what we hold most dear. This is a love that guides us as to what we truly cherish, both as individuals and as a society, and directs our lives and actions. Saint Augustine described human history as a struggle between two loves, which give rise to two ways of inhabiting the world and living together — or two “cities,” as it were: on the one hand, the love of God and neighbor; on the other, the exclusive love of self. “Two loves have built two cities: the earthly city, the love of self even to the contempt of God; the heavenly city, the love of God even to the contempt of self.”[^139] As throughout history, these two loves continue to contend for dominance in our hearts today. The age of AI is no exception: the construction of Babel or the rebuilding of Jerusalem begins within each one of us.
+<a id=p130_ch3_must>130</a>. Questioning this alternative path of progress and how we interpret and live it is ultimately a matter of examining our own hearts. The way we understand and shape relationships, work and institutions, in practice reveals our fundamental values. In the end, it all stems from what we hold most dear. This is a love that guides us as to what we truly cherish, both as individuals and as a society, and directs our lives and actions. Saint Augustine described human history as a struggle between two loves, which give rise to two ways of inhabiting the world and living together — or two “cities,” as it were: on the one hand, the love of God and neighbor; on the other, the exclusive love of self. “Two loves have built two cities: the earthly city, the love of self even to the contempt of God; the heavenly city, the love of God even to the contempt of self.”[^139] As throughout history, these two loves continue to contend for dominance in our hearts today. The age of Ai is no exception: the construction of Babel or the rebuilding of Jerusalem begins within each one of us.
 
 <!-- ===================================================================================== -->
 <!-- CHAPTER FOUR: SAFEGUARDING HUMANITY AT A TIME OF TRANSFORMATION; TRUTH, WORK, FREEDOM -->
@@ -955,7 +955,7 @@ If, however, power grows while the heart withers and human bonds fray, then we a
 <!-- p0   00:25 Ch4:: SAFEGUARDING HUMANITY AT A TIME OF TRANSFORMATION; TRUTH, WORK, FREEDOM ---- -->
 <!-- p131 00:25 Ch4_SAFEGUARDING::INTRO -->
 <a id=p131_ch4>131</a>. Having outlined the context in which the challenge of technological transformation is situated,
-especially those linked to AI and to transhumanist and posthumanist currents,
+especially those linked to Ai and to transhumanist and posthumanist currents,
 we cannot remain at the level of general analysis alone.
 When languages and tools change, so do everyday actions and social relationships.
 For this reason, we must focus on certain areas in which these transformations have particularly concrete, and at times tragic, consequences.
@@ -972,9 +972,9 @@ to <a id=4acomm>safeguard freedom against all forms of dependence and commercial
 #### Truth and democracy
 
 <!-- p132 01:35 Ch4_SAFEGUARDING::TRUTH::DEMOCRACY -->
-<a id=p132_ch4_truth>132</a>. The use of digital platforms and AI systems is driving profound changes in public and political communication.
+<a id=p132_ch4_truth>132</a>. The use of digital platforms and Ai systems is driving profound changes in public and political communication.
 Tools that could foster dialogue and participation are often used to construct distorted narratives and blur the boundaries between truth and falsehood, mixing facts with opinions.
-Disinformation did not begin with AI, yet today it finds a powerful amplifier in AI.
+Disinformation did not begin with Ai, yet today it finds a powerful amplifier in Ai.
 The ability to manipulate content, images and videos exposes people to biased or misleading perspectives.
 This problem has both cultural and moral dimensions, since the quality of public communication depends directly on social trust and, in turn, shapes it.
 At the same time, truthful information does not arise from centralized or automated control.
@@ -1032,7 +1032,7 @@ where reasoned argumentation and verification carry greater weight than immediat
 For families and schools, there is a growing need for new educational awareness and
 for formation concerning the proper and critical use of
 digital tools,
-AI and
+Ai and
 <a id=4bcomm>online commercial and financial platforms.</a><!--
 -->
 In universities, the principal challenge lies in the integration of knowledge,
@@ -1056,18 +1056,18 @@ which gives rise to fatigue, boredom and apathy concerning the effort required f
 <a id=p140_ch4_truth>140</a>. Education, by contrast, is a long journey requiring patience,
 and therefore needs time for development and for engagement with reality beyond appearances.
 This is a fundamental issue because every technology shapes those who use it.
-Educating people about the use of AI, then, involves teaching them to decide when and for what purpose it ought not to be used.
+Educating people about the use of Ai, then, involves teaching them to decide when and for what purpose it ought not to be used.
 The speed and ease with which answers or summaries can be obtained risk
 <a id=4extinguish>[extinguishing the desire to ask questions](doc/Magnifica_Humanitas_Presentation.md#profssa-leocadie-lushombo-it)</a>,
 which is a process that bears fruit only over time.
 As Plato wrote, the deepest and most important things are learned only after much time and effort,
 by engaging in discussion with others,
 “striking upon” ideas and experiences together like flint until the spark of understanding is kindled within us.[^147]
-We must learn, then, how to exercise restraint in the use of AI and to protect our young people from the promise of the perfect machine,
+We must learn, then, how to exercise restraint in the use of Ai and to protect our young people from the promise of the perfect machine,
 from that subtle temptation which renders human thought seemingly superfluous precisely when it is most needed.
 
 <!-- p141 13:55 Ch4_SAFEGUARDING::TRUTH::EDUCATION -->
-<a id=p141_ch4_truth>141</a>. In recent years, psychological and psychiatric literature has documented with growing insistence how early and unsupervised exposure to digital devices and social media can negatively impact sleep, attention span, control of emotions and relationships, especially during the most vulnerable stages of life, at times with tragic consequences. This is further aggravated by easy access to violent or degrading content that offends sensibility, to pornographic and hypersexualized material, to messages that trivialize the body and emotions, and to proposals that normalize risky behavior. Online phenomena such as grooming, blackmail and the sexual exploitation of minors are not uncommon, and are made more insidious by the use of fake profiles, algorithms that facilitate dangerous contact, and AI tools capable of manipulating images and videos. Having a personal mobile device at too early an age and using it without adult supervision can exacerbate young people’s vulnerabilities, foster addiction and expose them to isolation, bullying and cyberbullying, as well as to pressures to share intimate images or sensitive information.
+<a id=p141_ch4_truth>141</a>. In recent years, psychological and psychiatric literature has documented with growing insistence how early and unsupervised exposure to digital devices and social media can negatively impact sleep, attention span, control of emotions and relationships, especially during the most vulnerable stages of life, at times with tragic consequences. This is further aggravated by easy access to violent or degrading content that offends sensibility, to pornographic and hypersexualized material, to messages that trivialize the body and emotions, and to proposals that normalize risky behavior. Online phenomena such as grooming, blackmail and the sexual exploitation of minors are not uncommon, and are made more insidious by the use of fake profiles, algorithms that facilitate dangerous contact, and Ai tools capable of manipulating images and videos. Having a personal mobile device at too early an age and using it without adult supervision can exacerbate young people’s vulnerabilities, foster addiction and expose them to isolation, bullying and cyberbullying, as well as to pressures to share intimate images or sensitive information.
 
 <!-- p142 15:30 Ch4_SAFEGUARDING::TRUTH::EDUCATION -->
 <a id=p142_ch4_truth>142</a>. It is difficult for parents by themselves to resist the influence of business models that monetize attention and time. Therefore, it is essential to form an alliance among policy-makers, educational institutions and families that is capable of concretely supporting adults in this task. Far-sighted public policies are needed to oppose the immediate interests of platforms, concentrated in a few hands, when they conflict with the wellbeing of minors. In this regard, interventions by legislators are appropriate for setting age limits, holding service providers accountable rather than shifting the whole burden of control onto families, and for providing specific protections against all forms of online sexual exploitation and violence. Thus can children and adolescents, who are entrusted to our care, be genuinely protected as a precious treasure.[^148] At the same time, it is also necessary to teach children, adolescents and young people how to recognize manipulation, defend their dignity and respect that of others in digital environments.[^149]
@@ -1096,7 +1096,7 @@ for children and young people of every background, even when families’ economi
 <!-- p145 09:10 Ch4_SAFEGUARDING::TRUTH::SCHOOLS -->
 <a id=p145_ch4_truth>145</a>. The second major challenge is pedagogical.
 Many educational systems struggle to keep pace with change and to support the integral development of students.
-The advance of information technologies and AI is rapidly rendering curricula obsolete that were designed for a different era.
+The advance of information technologies and Ai is rapidly rendering curricula obsolete that were designed for a different era.
 Meanwhile, <a id=4rethink>[the organization of schools, physical spaces, evaluation methods and the role of teachers themselves must be rethought](doc/Magnifica_Humanitas_Presentation.md#profssa-leocadie-lushombo-it)</a>
 in order to promote an authentically integral education that addresses every dimension of the person.
 It is necessary to support the ongoing formation of teachers throughout their professional lives, so that they can engage positively with new technologies,
@@ -1159,16 +1159,16 @@ A: --> live with dignity through his or her own work.[^151]
 
 <!-- p150 24:35 Ch4_SAFEGUARDING::WORK::VALUE:: stifles our innovation -->
 <a id=p150_ch4_work>150</a>. <!--
-Qp150b0: --> Today, the convergence of automation, robotics and AI is <!-- doing what to work?
+Qp150b0: --> Today, the convergence of automation, robotics and Ai is <!-- doing what to work?
 A: --> rapidly transforming the very structure of work. <!--
-Qp150b1: What positive effect is claimed regarding the convergence of automation, robotics and AI
+Qp150b1: What positive effect is claimed regarding the convergence of automation, robotics and Ai
 A: --> It is said that this will bring great improvements for everyone. <!--
-Qp150b2: Will the convergence of automation, robotics and AI make work better?
+Qp150b2: Will the convergence of automation, robotics and Ai make work better?
 A: --> In reality, however, the “new ways” of working are not necessarily better, <!--
-Qp150b3: --> for “while AI promises to boost productivity by taking over mundane tasks, it frequently forces workers to adapt to <!-- what?
+Qp150b3: --> for “while Ai promises to boost productivity by taking over mundane tasks, it frequently forces workers to adapt to <!-- what?
 A: --> the speed and demands of machines, rather than machines being designed to support those who work. <!--
-Qp150b4: What are the three drawbacks to workers of AI as it is currently being used?
-A: --> As a result, contrary to the advertised benefits of AI, current approaches to technology can paradoxically de-skill workers, subject them to automated surveillance and relegate them to rigid and repetitive tasks. <!--
+Qp150b4: What are the three drawbacks to workers of Ai as it is currently being used?
+A: --> As a result, contrary to the advertised benefits of Ai, current approaches to technology can paradoxically de-skill workers, subject them to automated surveillance and relegate them to rigid and repetitive tasks. <!--
 Qp150b5: --> The need to keep up with the pace of technology can erode <!-- and stifle workers what?
 A: Erode --> workers’ sense of agency and stifle the innovative abilities they are expected to bring to their work.”[^152] <!--
 Qp150b6: --> Precisely in order to avoid this drift<!-- (of stifling the innovative abilities we are expected to bring to our work)-->, it is necessary to <!-- do what?
@@ -1195,7 +1195,7 @@ A: --> job insecurity and inequality, characterized by outsized remuneration for
 <a id=p152_ch4_work>152</a>. It is certainly desirable for technology to relieve humans of arduous, repetitive or dangerous tasks and to provide intelligent support for human activity. Yet, the protection of employment opportunities and the irreplaceable role of the individual must remain the general rule. The pursuit of greater profits cannot justify choices that systematically sacrifice jobs, because the human person is an end, not a means, and the economic order must remain subordinate to human dignity and the common good.
 
 <!-- p153 27:55 Ch4_SAFEGUARDING::WORK::UNEMPLOYMENT -->
-<a id=p153_ch4_work>153</a>. At the same time, we must acknowledge that every real transition involves discontinuities, for it is uneven, fragmented and sometimes conflictual. Consequently, no single model of change or universal solution exists, since there are places and situations that require different responses. Given the inequality that characterizes our world, the spread of AI and computational systems produces varied effects in different places. Wealthy societies automate rapidly and chaotically, reducing the need for a workforce and creating room for unemployment and institutional friction. Vast regions of the world, by contrast, remain trapped in hybrid economies, where underpaid human labor and partial technologies coexist without achieving genuine transformation. These areas become places of precarious labor, and hotbeds of instability and forced migration. Therefore, solutions must be sought at national and local levels through the involvement of intermediary communities. We need adaptive tools, including well-structured models, local initiatives, progressive redistribution and new rights of access to essential goods. While not pursuing an abstract harmony, we must build concrete forms of human coexistence at this time of transformation.
+<a id=p153_ch4_work>153</a>. At the same time, we must acknowledge that every real transition involves discontinuities, for it is uneven, fragmented and sometimes conflictual. Consequently, no single model of change or universal solution exists, since there are places and situations that require different responses. Given the inequality that characterizes our world, the spread of Ai and computational systems produces varied effects in different places. Wealthy societies automate rapidly and chaotically, reducing the need for a workforce and creating room for unemployment and institutional friction. Vast regions of the world, by contrast, remain trapped in hybrid economies, where underpaid human labor and partial technologies coexist without achieving genuine transformation. These areas become places of precarious labor, and hotbeds of instability and forced migration. Therefore, solutions must be sought at national and local levels through the involvement of intermediary communities. We need adaptive tools, including well-structured models, local initiatives, progressive redistribution and new rights of access to essential goods. While not pursuing an abstract harmony, we must build concrete forms of human coexistence at this time of transformation.
 
 <!-- p154 29:50 Ch4_SAFEGUARDING::WORK::UNEMPLOYMENT -->
 <a id=p154_ch4_work>154</a>. Work remains a fundamental dimension of the human experience, for not only is it a means of sustenance, but it is also a context for expression, relationships and contributing to the community. Therefore, the problems related to work extend beyond the income necessary for family survival. A society that guarantees employment to only a small fraction of the population, despite having a high level of technical development, risks exposing many to forced inactivity, a lack of responsibility and the absence of daily tasks and stimuli, resulting in human and cultural impoverishment. This creates a paradox of material progress and anthropological regression that undermines the foundations of a just and stable social peace. For this reason, the Church’s Social Doctrine insists that access to work for all must be a high priority for public policies and economic processes, serving as a criterion for evaluating the human quality of any development model.[^155] Moreover, in those parts of the world where work tends to diminish or change radically due to technological and organizational processes outside of democratic control, we must rethink the nature of work and its connection to citizenship, ensuring that unemployment does not jeopardize social participation.
@@ -1207,7 +1207,7 @@ A: --> The initiatives which emerged from that tradition, including associations
 Qp155b1: What was the result of the initiatives emerging from the Social Doctrine tradition launched by Rerum Novarum?
 A: --> have contributed decisively to improving labor legislation, protecting the most vulnerable and promoting more humane conditions.[^156] <!--
 Qp155b2: Are these sufficient to protect humanity in the digital age: improving labor legislation, protecting the most vulnerable and promoting more humane conditions?
-A: --> Today, however, these instruments are no longer sufficient by themselves in the face of the transformations driven by AI, the new organization of markets and the competitiveness that is rarely concerned with social sustainability. <!--
+A: --> Today, however, these instruments are no longer sufficient by themselves in the face of the transformations driven by Ai, the new organization of markets and the competitiveness that is rarely concerned with social sustainability. <!--
 Qp155b3: What types of organization and leaders are now needed to develop rapidly adequate shared regulations and protections, including at the international level?
 A: --> New collaborative efforts are needed among political leaders, labor organizations, the business world and the scientific community in order to develop rapidly adequate shared regulations and protections, including at the international level.[^157] <!--
 Qp155b4: What does Magnifica Humanitas call upon labor unions to do now?
@@ -1217,7 +1217,7 @@ Qp155b5: --> without bold decisions<!-- to support labor, what looms large? -->,
 A: --> the prospect of greater poverty and inequality looms large, which would leave many individuals marginalized, stranded and surrounded by the machines and automated systems that have replaced them.
 
 <!-- p156 33:10 Ch4_SAFEGUARDING::WORK::UNEMPLOYMENT -->
-<a id=p156_ch4_work>156</a>. At this time of transition, it is not enough to react only when jobs disappear; we must oversee the transformation in advance. One viable path is, first of all, to establish social criteria for innovation. Here, every introduction of automation and AI should be accompanied by verifiable measures to protect the employment, retraining and participation of workers. In this way, technology will be oriented toward freeing up human time and capabilities, rather than producing exclusion. Second, we need proactive policies that make continuous training and professional transitions accessible to all, ensuring that the cost of adaptation does not fall solely on individuals. Finally, there needs to be a corporate commitment to include quality and dignity of work among its indicators of success. When these conditions are present, innovation can serve as an ally of safer, more creative and dignified work; without them, innovation tends to become an accelerator of injustice.
+<a id=p156_ch4_work>156</a>. At this time of transition, it is not enough to react only when jobs disappear; we must oversee the transformation in advance. One viable path is, first of all, to establish social criteria for innovation. Here, every introduction of automation and Ai should be accompanied by verifiable measures to protect the employment, retraining and participation of workers. In this way, technology will be oriented toward freeing up human time and capabilities, rather than producing exclusion. Second, we need proactive policies that make continuous training and professional transitions accessible to all, ensuring that the cost of adaptation does not fall solely on individuals. Finally, there needs to be a corporate commitment to include quality and dignity of work among its indicators of success. When these conditions are present, innovation can serve as an ally of safer, more creative and dignified work; without them, innovation tends to become an accelerator of injustice.
 
 <!-- Ch4 B.3 WORK - -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --  -->
 #### An economy that values dignity
@@ -1265,11 +1265,11 @@ is fundamentally different from finance aimed at the development, creation and e
 <a id=p162_ch4_work>162</a>. Just laws and methods of redistribution are certainly necessary for correcting imbalances, including tax systems that lighten the burden on the weakest and ask for more from those with greater resources. However, the pursuit of social justice should not be considered a separate issue that follows only after the production of wealth, as if the economy existed solely to create wealth, with politicians only intervening afterwards in order to distribute it. Indeed, justice concerns every phase of economic activity, from resource acquisition to financing, and from production to consumption; every choice has moral consequences.[^163]
 
 <!-- p163 42:06 Ch4_SAFEGUARDING::WORK::DIGNIFIED_JOBS -->
-<a id=p163_ch4_work>163</a>.  More than ever, in the age of AI and robotics, it is no longer possible to rely solely on the “invisible hand” of the market.[^164] Politics has the task of orientating economies and technologies to the common good, promoting dignified work, social inclusion and an equitable distribution of the benefits of innovation. Since many economic decisions transcend national borders, there is also a need for international cooperation capable of defining common strategies, especially in favor of the most vulnerable countries and people, in order to promote development and overcome welfare dependency. The thinking behind these choices is the immeasurable dignity of every person, the common good and a world truly governed for everyone.
+<a id=p163_ch4_work>163</a>.  More than ever, in the age of Ai and robotics, it is no longer possible to rely solely on the “invisible hand” of the market.[^164] Politics has the task of orientating economies and technologies to the common good, promoting dignified work, social inclusion and an equitable distribution of the benefits of innovation. Since many economic decisions transcend national borders, there is also a need for international cooperation capable of defining common strategies, especially in favor of the most vulnerable countries and people, in order to promote development and overcome welfare dependency. The thinking behind these choices is the immeasurable dignity of every person, the common good and a world truly governed for everyone.
 The interdependence between peace and development, as Saint Paul VI prophetically wrote in 1967, [^165] remains applicable today, for prosperity contributes to building and reinforcing peace only if it is widespread, inclusive and sustainable.
 
 <!-- p164 43:29 Ch4_SAFEGUARDING::WORK::DIGNIFIED_JOBS -->
-<a id=p164_ch4_work>164</a>. In practical terms, in the age of AI and robotics, ensuring that the economy favors human dignity means adopting certain criteria for firm action. <!--
+<a id=p164_ch4_work>164</a>. In practical terms, in the age of Ai and robotics, ensuring that the economy favors human dignity means adopting certain criteria for firm action. <!--
 -->
 First, transparency and accountability: when data and algorithms influence
 credit distribution,
@@ -1369,7 +1369,7 @@ reflect the same mentality, in new forms, that tolerates relationships of subord
 <!-- p173 0:54:28 Ch4_SAFEGUARDING::FREEDOM::SLAVERY -->
 <a id=p173_ch4_freedom>173</a>. This distorted view of the human person is reflected today
 in various forms of servitude directly linked to the digital economy.
-<a id=4magic>[Nothing in the world of AI is immaterial or magical.](doc/Magnifica_Humanitas_Presentation.md#profssa-leocadie-lushombo-it)</a>
+<a id=4magic>[Nothing in the world of Ai is immaterial or magical.](doc/Magnifica_Humanitas_Presentation.md#profssa-leocadie-lushombo-it)</a>
 Every seemingly immediate and flawless response is the result of a long chain of mediation, involving vast networks of natural resources, energy infrastructure and, above all, people.
 A significant part of the digital economy’s functioning relies on
 the silent work of millions of people engaged in essential yet largely unseen activities,
@@ -1378,7 +1378,7 @@ model training and
 content moderation,
 often involving disturbing material.
 In many cases, these workers are young people, predominantly women, working under demanding conditions for minimal wages.
-Added to this invisible labor is the even harsher work of extracting the resources required for the production of the devices and microprocessors on which AI depends.
+Added to this invisible labor is the even harsher work of extracting the resources required for the production of the devices and microprocessors on which Ai depends.
 <a id=4rare>[In some regions of the world, children and adolescents work in dangerous conditions, crushing the materials from which rare earth elements are extracted.  The bodies of these people are scarred, injured and worn down so that computational flow may continue uninterruptedly.](doc/Magnifica_Humanitas_Presentation.md#profssa-leocadie-lushombo-it)</a>
 Furthermore, criminal networks use online platforms, messaging systems, anonymous payment methods and profiling techniques in order to
 recruit, control and transport victims of trafficking — very often minors — reducing men and women
@@ -1389,7 +1389,7 @@ if they are built on a chain of exploitation that remains deliberately hidden.
 If technology promises emancipation, yet produces new forms of global subordination, it stands in contradiction to the fundamental principle of human dignity.
 
 <!-- p174 0:57:16 Ch4_SAFEGUARDING::FREEDOM::SLAVERY -->
-<a id=p174_ch4_freedom>174</a>. The fight against new forms of slavery is a decisive test for the ethical discernment of AI and digital transformation.
+<a id=p174_ch4_freedom>174</a>. The fight against new forms of slavery is a decisive test for the ethical discernment of Ai and digital transformation.
 In continuity with the tradition inaugurated by Leo XIII,
 the Church renews her firm condemnation of all forms of slavery, trafficking and the commodification of persons.
 She likewise highlights the urgent need for reflection and action that keep the inalienable dignity of every human being and the common good,
@@ -1438,10 +1438,10 @@ Entire regions, especially those marked by structural fragility and limited geop
 ## CHAPTER FIVE: THE CULTURE OF POWER AND THE CIVILIZATION OF LOVE
 
 <!-- p182 00:25 Ch5::INTRO THE CULTURE OF POWER AND THE CIVILIZATION OF LOVE ------------------- -->
-<a id=p182_ch5>182</a>. Having considered how AI is transforming certain aspects of life and society, in particular the serious implications for human dignity, we must now turn our attention to the yet more tragic issue of war. Here the question is not merely the efficiency of new tools, but also the risk that technology, detached from ethics and responsibility, will render decisions about life and death more rapid and impersonal, and will present the use of force as an immediate and viable option. In an increasingly interdependent world, peace is not simply one issue among others, but a prerequisite for the universal common good and a test of the moral maturity of peoples, especially of those who bear responsibility for governing.
+<a id=p182_ch5>182</a>. Having considered how Ai is transforming certain aspects of life and society, in particular the serious implications for human dignity, we must now turn our attention to the yet more tragic issue of war. Here the question is not merely the efficiency of new tools, but also the risk that technology, detached from ethics and responsibility, will render decisions about life and death more rapid and impersonal, and will present the use of force as an immediate and viable option. In an increasingly interdependent world, peace is not simply one issue among others, but a prerequisite for the universal common good and a test of the moral maturity of peoples, especially of those who bear responsibility for governing.
 
 <!-- p183 01:15 Ch5::INTRO -->
-<a id=p183_ch5>183</a>. The digital revolution is changing the nature of conflict. Alongside conventional warfare, there are hybrid forms such as cyberattacks, information manipulation, campaigns of influence and the automation of strategic decisions. AI acts as an accelerating factor in these processes, particularly within a context where many technologies are intrinsically ambivalent. Consequently, what is created for defense can be rapidly repurposed for offense, and the fine line between protection and aggression becomes blurred. While AI can enhance the defense and protection of civilians, it can also lower the threshold for the use of force, shield people from responsibility and foster a culture in which the enemy is reduced to a statistic and the victim to “collateral damage.” Faced with these transformations, we must recall the principles of Social Doctrine — the dignity of the person, the common good, the universal destination of goods, subsidiarity, solidarity and justice — for they are criteria for judging whether technologies truly serve humanity or are subjugating it. We should, therefore, consider these principles as guidelines for our decision-making.
+<a id=p183_ch5>183</a>. The digital revolution is changing the nature of conflict. Alongside conventional warfare, there are hybrid forms such as cyberattacks, information manipulation, campaigns of influence and the automation of strategic decisions. Ai acts as an accelerating factor in these processes, particularly within a context where many technologies are intrinsically ambivalent. Consequently, what is created for defense can be rapidly repurposed for offense, and the fine line between protection and aggression becomes blurred. While Ai can enhance the defense and protection of civilians, it can also lower the threshold for the use of force, shield people from responsibility and foster a culture in which the enemy is reduced to a statistic and the victim to “collateral damage.” Faced with these transformations, we must recall the principles of Social Doctrine — the dignity of the person, the common good, the universal destination of goods, subsidiarity, solidarity and justice — for they are criteria for judging whether technologies truly serve humanity or are subjugating it. We should, therefore, consider these principles as guidelines for our decision-making.
 
 <!-- p184 02:30 Ch5::INTRO -->
 <a id=p184_ch5>184</a>. In this chapter, therefore, I will compare two opposing approaches,
@@ -1478,7 +1478,7 @@ It is this prospect of commitment, this construction site of hope, that we call 
 In that context, the Church proposed an alternative path to that of ideological opposition between systems, and envisioned a social order in which justice and charity are intertwined and love becomes the guiding principle of economic, political and cultural life. Today, we must resolutely recover this vision, for the civilization of love is no naïve utopia, but a demanding project, which consists in translating charity into structures of justice, giving institutional form to fraternity and regarding others — whether individuals or peoples — as allies necessary for building the common good. As the Encyclical Letter Fratelli Tutti reminded us, only this social love is capable of becoming a culture and a norm, and thereby of bringing about a stable international order, transforming mere armed coexistence into a community with a shared future.[^178]
 
 <!-- p187 05:40 Ch5::LOVE_IN_DIGITAL_AGE:: -->
-<a id=p187_ch5_love>187</a>. This insight proves even more fundamental in the current context of digital transformation. Digital networks, the globalized economy and the development of AI create increasingly tighter bonds, linking — in real time — decisions made in one place to the effects they produce elsewhere. In this sense, the words of the Second Vatican Council on the growing interdependence between peoples remain timely, for the common good is taking on an increasingly universal dimension, with rights and duties concerning the entire human family.[^179] The project for a civilization of love, therefore, must undertake the task of transforming this imposed interdependence into a willed and chosen solidarity. This is the guiding principle for technological processes: it is not enough for artificial intelligence to make us more efficient or connected; it must also serve to build a universal human family, with shared rights and duties, where digital proximity becomes a real opportunity for encounter and mutual care.
+<a id=p187_ch5_love>187</a>. This insight proves even more fundamental in the current context of digital transformation. Digital networks, the globalized economy and the development of Ai create increasingly tighter bonds, linking — in real time — decisions made in one place to the effects they produce elsewhere. In this sense, the words of the Second Vatican Council on the growing interdependence between peoples remain timely, for the common good is taking on an increasingly universal dimension, with rights and duties concerning the entire human family.[^179] The project for a civilization of love, therefore, must undertake the task of transforming this imposed interdependence into a willed and chosen solidarity. This is the guiding principle for technological processes: it is not enough for artificial intelligence to make us more efficient or connected; it must also serve to build a universal human family, with shared rights and duties, where digital proximity becomes a real opportunity for encounter and mutual care.
 
 <!-- Ch5 B<5 CULTURE OF POWER ============================================================ -->
 ### The culture of power
@@ -1524,24 +1524,24 @@ It is in this context that humanity is slipping into a violent culture of power,
 #### Weapons and artificial intelligence
 
 <!-- p197 15:05 Ch5::POWER::WEAPONS -->
-<a id=p197_ch5_power>197</a>. The above-mentioned scenario is linked to the unceasing development of weapons systems, particularly those involving AI. The Holy See has recently observed that the growing ease with which autonomous weapons systems can be deployed makes war more “feasible” and less subject to human control. This violates the principle that armed force should be used only as a last resort in cases of legitimate self-defense.[^183] For this reason, the development and use of AI in warfare must be subject to the most rigorous ethical constraints, to guarantee respect for human dignity and the sanctity of life and to avoid a race to develop such arms.[^184]
+<a id=p197_ch5_power>197</a>. The above-mentioned scenario is linked to the unceasing development of weapons systems, particularly those involving Ai. The Holy See has recently observed that the growing ease with which autonomous weapons systems can be deployed makes war more “feasible” and less subject to human control. This violates the principle that armed force should be used only as a last resort in cases of legitimate self-defense.[^183] For this reason, the development and use of Ai in warfare must be subject to the most rigorous ethical constraints, to guarantee respect for human dignity and the sanctity of life and to avoid a race to develop such arms.[^184]
 
 <!-- p198 15:45 Ch5::POWER::WEAPONS:: Moral agents -->
 <a id=p198_ch5_power>198</a>. Sometimes there is talk of “artificial moral agents,” as if machines were able to distinguish between right and wrong with greater consistency than a human being.
 Yet moral judgment cannot be reduced to calculation, for it involves conscience, personal responsibility and the recognition of the other as a person.
 Therefore, it is not permissible to entrust lethal or otherwise irreversible decisions to artificial systems.
 No algorithm can make war morally acceptable.
-AI does not remove the intrinsic inhumanity of conflict;
+Ai does not remove the intrinsic inhumanity of conflict;
 indeed it can only bring about conflict more quickly and render it more impersonal,
 lowering the threshold for resorting to violence, transforming defense into threat prediction and thus reducing victims to data.
 In this way, it will accustom us to the idea that violence is inevitable and needs only to be optimized.
 This does not diminish the importance of instilling, as far as possible,
 values and sound judgment into the artificial systems we build,
 so that they can contribute to a moral ecosystem in which humans are better able to listen to their own consciences,
-as well as allowing AI models to establish appropriate boundaries.
+as well as allowing Ai models to establish appropriate boundaries.
 
 <!-- p199 17:00 Ch5::POWER::WEAPONS -->
-<a id=p199_ch5_power>199</a>. It is not enough to invoke a generic type of ethics. Concrete criteria for discernment must be established. The first such criterion concerns personal responsibility. When a decision to strike becomes automated or opaque, the risk of abdicating responsibility increases. For this reason, the chain of responsibility must be identifiable and verifiable; those who design, train, authorize and employ technology must be held accountable for their decisions. The second criterion pertains to the moral timeframe for making judgments. While AI tends to expedite the decision-making processes, speed and efficiency should never be the supreme motivating force for the irreversible decisions made in the context of war. The third criterion is the identification and protection of civilians. Any technology that facilitates attacks without seeing the face of human beings lowers the moral threshold of conflict. Target selection and the use of force must not confuse combatants and non-combatants, nor ignore the impact on defenseless populations.
+<a id=p199_ch5_power>199</a>. It is not enough to invoke a generic type of ethics. Concrete criteria for discernment must be established. The first such criterion concerns personal responsibility. When a decision to strike becomes automated or opaque, the risk of abdicating responsibility increases. For this reason, the chain of responsibility must be identifiable and verifiable; those who design, train, authorize and employ technology must be held accountable for their decisions. The second criterion pertains to the moral timeframe for making judgments. While Ai tends to expedite the decision-making processes, speed and efficiency should never be the supreme motivating force for the irreversible decisions made in the context of war. The third criterion is the identification and protection of civilians. Any technology that facilitates attacks without seeing the face of human beings lowers the moral threshold of conflict. Target selection and the use of force must not confuse combatants and non-combatants, nor ignore the impact on defenseless populations.
 
 <!-- p200 18:15 Ch5::POWER::WEAPONS -->
 <a id=p200_ch5_power>200</a>. These criteria give rise to certain non-negotiable requirements. First, all systems used in a war setting must guarantee the possibility of retracing and reconstructing decision-making processes, so that accountability and blame are not collapsed into “the machine.” Second, the decision to use lethal force cannot be delegated to opaque or automated processes, but must remain under effective, self-aware and responsible human control. Finally, it is imperative to establish a shared framework — also at the international level — in order to curb the technological arms race and ensure robust protection for civilians and the infrastructures necessary for their survival.
@@ -1637,7 +1637,7 @@ thereby creating an environment in which new conflicts can develop almost imperc
 <a id=p208_ch5_power>208</a>. In these situations, the issue of concrete safeguards to prevent future violence remains an open question. When a culture normalizes and justifies conflict, a dangerous pathway opens up, in that what seems unthinkable today may become acceptable tomorrow in the name of utility or security. In countries marked by serious social tensions, we cannot rule out the possibility that some leaders may consider armed conflict as an effective way of diverting attention from domestic problems and a cynical tool for managing difficulties.
 
 <!-- p209 25:30 Ch5::POWER::SUPPOSED -->
-<a id=p209_ch5_power>209</a>. A particular responsibility rests on the shoulders of those who work in the field of research. All the key players in this field — scientists, business owners, investors, academic authorities, politicians and others — must work with a transparent and responsible mindset, while maintaining an acute awareness of the broader context of the technological advancements they help to cultivate, including those related to AI. When people limit themselves to looking only at their own sector, they may deceive themselves into believing they are performing actions that are morally neutral and avoid questions about the ultimate ends that guide certain experiments. In this way, they risk cooperating — perhaps unknowingly — with questionable projects that fuel new forms of violence, manipulation and dominance.
+<a id=p209_ch5_power>209</a>. A particular responsibility rests on the shoulders of those who work in the field of research. All the key players in this field — scientists, business owners, investors, academic authorities, politicians and others — must work with a transparent and responsible mindset, while maintaining an acute awareness of the broader context of the technological advancements they help to cultivate, including those related to Ai. When people limit themselves to looking only at their own sector, they may deceive themselves into believing they are performing actions that are morally neutral and avoid questions about the ultimate ends that guide certain experiments. In this way, they risk cooperating — perhaps unknowingly — with questionable projects that fuel new forms of violence, manipulation and dominance.
 
 <!-- Ch5 C  CIVILIZATION OF LOVE ======================================================== -->
 ### Building the civilization of love
@@ -1814,7 +1814,7 @@ The “spirit of Assisi,” evoked by Saint John Paul II and carried forward by 
 <a id=p224_ch5_building>224</a>.  In international relations, dialogue is an irreplaceable diplomatic tool for preventing conflicts and rebuilding bonds of trust. Faced with the impulsive broadcasts, aggressive rhetoric and power politics that characterize our time, “the vocation of diplomacy is to foster dialogue with all parties, including those interlocutors considered less ‘convenient’ or not considered legitimized to negotiate.”[^201] Therefore, every ounce of humility and patience should be employed in order to nurture even the faintest signs of goodwill among parties in conflict, so as to advance the process of peace.
 
 <!-- p225 41:35 Ch5::CIVILIZATION_OF_LOVE::DIMPLOMACY -->
-<a id=p225_ch5_building>225</a>. Cyberspace too has become a battleground. Cyberattacks, data manipulation and campaigns of influence, orchestrated with the help of AI, can destabilize entire countries even before open armed conflict erupts. Moreover, in this area, the attribution of responsibility is often uncertain. When it is unclear who carried out an attack, the risk of disproportionate reaction, miscalculation and escalation increases. For this reason, diplomacy must be capable of operating effectively in this new environment, negotiating shared regulations on the use of digital technologies, in order to protect civilians and the most vulnerable from “invisible” yet real forms of violence.
+<a id=p225_ch5_building>225</a>. Cyberspace too has become a battleground. Cyberattacks, data manipulation and campaigns of influence, orchestrated with the help of Ai, can destabilize entire countries even before open armed conflict erupts. Moreover, in this area, the attribution of responsibility is often uncertain. When it is unclear who carried out an attack, the risk of disproportionate reaction, miscalculation and escalation increases. For this reason, diplomacy must be capable of operating effectively in this new environment, negotiating shared regulations on the use of digital technologies, in order to protect civilians and the most vulnerable from “invisible” yet real forms of violence.
 
 <!-- p226 42:30 Ch5::CIVILIZATION_OF_LOVE::DIMPLOMACY -->
 <a id=p226_ch5_building>226</a>. International organizations, particularly the United Nations, are essential instruments for promoting a civilization of love, for they can foster dialogue among nations and promote the peaceful resolution of conflicts, the integral development of peoples, the protection of the most vulnerable, disarmament and the care of creation. Through such efforts, the international community can work to reduce inequalities, defend the rights of refugees and minorities, reallocate resources from military spending to human development and protect our common home. The Holy See supports and accompanies these endeavors, while also recognizing that the current weaknesses of the UN and the international political system reveal the need for profound reforms. This is not simply a question of technical adjustments, for the crisis of convictions and values that also concerns the ethical foundations of nations makes it more difficult to direct multilateralism toward the true common good.[^202]
@@ -1883,7 +1883,7 @@ Qp232b4: --> What saves humanity is the divine love that <!-- does what?
 A: --> descends into the most fragile point of our history and renews it from within.
 
 <!-- p233 05:45 END::INCARNATE -->
-<a id=p233_fini_word>233</a>. For this reason, as a believer among believers, I invite everyone to contemplate, in the face of the Son of God, the grandeur of humanity that shines a light also on the era of AI. <!--
+<a id=p233_fini_word>233</a>. For this reason, as a believer among believers, I invite everyone to contemplate, in the face of the Son of God, the grandeur of humanity that shines a light also on the era of Ai. <!--
 Qp233b1: --> In Christ, we are called to cooperate in the work of <!-- what? Rather than be disinterested what?
 A: --> creation, rather than be disinterested observers of technological processes that limit our freedom and responsibility.[^212] <!--
 Qp233b2: --> The dignity inscribed in each of us by the Holy Spirit can also be seen in our capacity to reflect <!-- what? Choose what? And love how?
@@ -1984,7 +1984,7 @@ A: --> justice and peace! <!--
 Qp240b1: --> The same technologies that facilitate communication and access to resources can also support models that exploit <!-- what? And create what? And derive what from what?
 A: --> the most vulnerable, create new forms of slavery and derive profit from conflict. <!--
 Qp240b2: --> Every technical or economic decision should include <!-- what? And be an opportunity for what?
-A: --> spiritual discernment and be an opportunity for assessing whether the advances in AI are promoting justice and participation or concentrating wealth and power in the hands of a select few. <!--
+A: --> spiritual discernment and be an opportunity for assessing whether the advances in Ai are promoting justice and participation or concentrating wealth and power in the hands of a select few. <!--
 Qp240b3: --> I would encourage a careful examination <!-- what three things?
 A: --> of the supply chains of digital production, the working conditions hidden behind our devices and the mechanisms that profit from manipulation and war. <!--
 Qp240b4: --> At the same time, practical ways of fostering <!-- what three things must be found?
@@ -2068,7 +2068,7 @@ Qp245b0: --> With the same faith as Mary, let us become <!-- what?
 A: --> “weavers of hope” in our world, sharing who we are and what we have, <!--
 Qp245b1: Why should we become “weavers of hope”, sharing who we are and what we have?
 A: --> so that the presence of Jesus may grow among us and his Kingdom take shape. <!--
-Qp245b2: --> In the humble fidelity of daily life, even the era of AI can become a time in which <!-- what happens?
+Qp245b2: --> In the humble fidelity of daily life, even the era of Ai can become a time in which <!-- what happens?
 A: --> the Holy Spirit brings about the civilization of love in our lives. <!--
 Qp245b3: --> Indeed, the Lord continues to make all things new and offers every era the possibility of <!-- what?
 A: --> becoming part of salvation history in the light of the Incarnation. <!--
