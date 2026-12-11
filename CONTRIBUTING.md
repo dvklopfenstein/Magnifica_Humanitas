@@ -10,7 +10,7 @@ in the same hierarchical format as the Table of Contents (TOC). For example:
   * Introduction
   * Chapter One: A Dynamic Approach Faithful to the Gospel
   * Chapter Two: Foundations and Principles of the Social Doctrine of the Church
-  * Chapter Three: Technology and Dominance. The Grandeur of Humanity in Light of the Promises of AI
+  * Chapter Three: Technology and Dominance. The Grandeur of Humanity in Light of the Promises of Ai
   * Chapter Four: Safeguarding Humanity at a Time of Transformation. Truth, Work, Freedom
   * Chapter Five: The Culture of Power and the Civilization of Love
   * Conclusion

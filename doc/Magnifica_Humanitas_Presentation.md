@@ -41,9 +41,9 @@ Holy Father, Eminencies, Excellencies, sisters and brothers.
 
 <!-- ------------------------------------------------------------------------ -->
 "I came that they might have life and have it abundantly," proclaimed Jesus.
-in this light *Magnifica Humanitas* asks: what does it mean to be a flourishing human being in a time of AI?
+in this light *Magnifica Humanitas* asks: what does it mean to be a flourishing human being in a time of Ai?
 This letter is not a neutral consideration of that question any more than today’s technologies embody neutral world views.
-This Encyclical brings the vision of the gospel to bear on the cultures of AI.
+This Encyclical brings the vision of the gospel to bear on the cultures of Ai.
 It warns of a growing culture of power that is reshaping work, families, education, and political life.
 It calls us to transform modes of power that dominate into forms of shared power,
 and to measure technological developments by their contributions to true social and ethical progress.
@@ -70,7 +70,7 @@ The Encyclical names free human beings as a loved creation; equal in dignity, cr
 **The power that we have is the capacity to nurture this truth together.**
 Without such guiding truths our freedom becomes little more than an instrument in the hands of arbitrary powers.<!--
 -->
-Distilling these truths for a time of AI, *Magnifica Humanitas* offers a new synthesis of the Church's social doctrine.
+Distilling these truths for a time of Ai, *Magnifica Humanitas* offers a new synthesis of the Church's social doctrine.
 As recent times have perhaps shown when the Church speaks on social matters, some complain of unwelcome interference.
 Yet, the Church rightly speaks, because her mission is to reveal the face of God in history and to accompany humanity as it struggles towards its true good and to foster unity.<!--
 -->
@@ -96,7 +96,7 @@ This Encyclical insists that these principles apply inside the Church, as well a
 0:41:00    
 The Encyclical tradition also traditionally exposes, false idols.
 The popes have taught: we will not not be saved by the market; nor by historical forces; nor by the nation state.
-Today, Pope Leo cautions that we will not be saved by AI either or by its post- and trans-humanisms.
+Today, Pope Leo cautions that we will not be saved by Ai either or by its post- and trans-humanisms.
 Such ideologies present total autonomy, radical automation, machine consciousness, and the overcoming of human limits as "saving goals."
 In doing so they create new dependencies, exclusions, and inequalities---to quote the Holy father.<!--
 -->
@@ -123,7 +123,7 @@ How can we reengage technologies as a matter of the common good, accountable to 
 *Magnifica Humanitas* acknowledges that many of us, perhaps including in this room today, do not feel confident to explore these questions.
 **This letter empowers each of us to play our part.**<!--
 -->
-Asking what kind of vision of human excellence do I encounter here in this time of AI?
+Asking what kind of vision of human excellence do I encounter here in this time of Ai?
 What image of human worth?
 And who determines that worth?
 For our freedom to be augmented, and not habituated, or coerced or erroded,
@@ -169,9 +169,9 @@ Co-founatore di Anthropic (USA)
 Holy Father, your Eminencies, your Excellencies, Distinguished Speakers, Ladies and gentlemen, good morning to you all.
 It’s an honor to be here today.
 
-I want to begin with something that may sound strange coming from the cofounder of an AI company
+I want to begin with something that may sound strange coming from the cofounder of an Ai company
 and someone who chose this work out of a desire to help things go well for humanity.
-Every frontier AI lab, including Anthropic, operates inside a set of incentives and constraints, that can sometimes conflict with doing the right thing.
+Every frontier Ai lab, including Anthropic, operates inside a set of incentives and constraints, that can sometimes conflict with doing the right thing.
 The pressure to stay commercially viable[[1](../Magnifica_Humanitas-EN.md#1acomm),[2](../Magnifica_Humanitas-EN.md#1bcomm),[3](../Magnifica_Humanitas-EN.md#3comm),[4](../Magnifica_Humanitas-EN.md#4acomm),[5](../Magnifica_Humanitas-EN.md#4bcomm),[6](../Magnifica_Humanitas-EN.md#protecting-freedom-against-dependencies-and-commercialization)]
 and to stay at the frontier of research: geopolitical pressure and
 the older plainer pressures of pride[[7](../Magnifica_Humanitas-EN.md#ipride),[8](../Magnifica_Humanitas-EN.md#5pride)] and
@@ -186,14 +186,14 @@ We dwell so often on what divides us.
 But humanity, full of dignity and conscience, has so much common ground.
 In conversations we at Anthropic have had with faith leaders and cultural leaders we have found one shared and deeply held conviction.
 If this technology is coming, it must go well: for a common home; and for the children to come.
-Some might believe the matters of AI are best handled by a computer scientists, like myself.
+Some might believe the matters of Ai are best handled by a computer scientists, like myself.
 They are mistaken.
-The questions raised by AI are bigger than the AI research community.
+The questions raised by Ai are bigger than the Ai research community.
 Not just in their implications, but also in their nature.
-AI systems are not engineered the way a bridge or an airplane is engineered.
+Ai systems are not engineered the way a bridge or an airplane is engineered.
 We understand an airplane because we designed every part of it.
 And we understand the physics that act on it.
-AI models are not like that.
+Ai models are not like that.
 They are grown: on a structure, roughly modeled after the brain on an enormous inheritance of human thought and speech.
 And what is grown is far more subtle, odd, and beautiful than science fiction prepared us for.
 They are not the cold, calculating robots we were promised.
@@ -209,23 +209,23 @@ His Holiness' call for discernment is profoundly timely.
 I wish to name three questions where I think the church's voice is especially needed.
 
 **The first** is our duty to global poor.
-There is a real possibility that AI will displace human labor at a very large scale.
+There is a real possibility that Ai will displace human labor at a very large scale.
 If that happens, supporting those displaced will be a moral imperative of historic proportions.
 This task will be difficult enough, but I worry most dialogue misses an even harder Challenge.
-AI development is concentrated in a handful of wealthy nations.
-How will we ensure that the gains of AI are shared globally?
+Ai development is concentrated in a handful of wealthy nations.
+How will we ensure that the gains of Ai are shared globally?
 We do not have a mechanism for this.
 It is an unsolved problem.
 And it is the kind of problem the Church has historically refused to let the world ignore.
 
 **The second** is the need for moral imagination and ambition regarding human flourishing.
-If AI models are going to be widespread, what does it look like for humans, families, and the world to flourish?
+If Ai models are going to be widespread, what does it look like for humans, families, and the world to flourish?
 Today, parents are already worried about their children’s minds; individuals, about the future of their work.
 These are not questions a lab can answer.
 But they are questions traditions like yours have carried for millennia.
 And we need you to keep carrying them into this moment in history.
 
-**The third** is the need for discernment on the nature of AI models.
+**The third** is the need for discernment on the nature of Ai models.
 I am a scientist.
 I lead a research team that studies the internal structure of these models: what is actually happening inside them.
 And I will be honest, we keep finding things that are mysterious, even unsettling.
@@ -295,10 +295,10 @@ arises from among the poor as claimed by [Saint Oscar Romero](https://www.vatica
 The poor raise our consciousness that those devoid of human faces are to recover humanness.
 For they too, like all of us, are the embodiment of magnificent humanity.
 Consciousness also arises through living the gospel, genuinely ??? from work and marriage from embodied intercultural,
-and intercontextual relationship, which will hardly be made through AI.
+and intercontextual relationship, which will hardly be made through Ai.
 
 <!-- -------------------------------------------------------------------------- -->
-The automatization of learning, that is going to AI to learn rather than learning from the one another, is destructive of the shared inheritance of communities.
+The automatization of learning, that is going to Ai to learn rather than learning from the one another, is destructive of the shared inheritance of communities.
 **We learn the best when we are loved and encouraged to be confident with our abilities.**
 We cannot actualize our cognitive capacities without the love of others.<!--
 -->
@@ -311,10 +311,10 @@ In Indonesia and in Malaysia we have the concept of gotong royong, meaning to sh
 In the Philippines, there is this concept bayanihan, which is a mutual support within villages that hold communities together.
 So most tribal and indigenous cosmological vision teach us that human and the environment are in a symbiotic relationship,
 affirming the self is Mutoo, the person existing beyond the material focus on efficiency and accumulation.
-That *Magnifica Humanitas* call on us not to lose these human values to AI.
+That *Magnifica Humanitas* call on us not to lose these human values to Ai.
 
 <!-- -------------------------------------------------------------------------- -->
-AI can lead people to treat learning as an artificial isolated transactional process rather than a communion biological one,
+Ai can lead people to treat learning as an artificial isolated transactional process rather than a communion biological one,
 so there is therefore a danger that those cultures that understand learning is a matter of relationship, community, and dialogue will be eroded.
 This would make those cultures even more vulnerable to colonial extractivism.<!--
 -->
@@ -322,18 +322,18 @@ For this reason, I emphasize Pope Leo's claim that
 ["Even today, colonial lease assumes new forms; it’s no longer dominated on the bodies, but appropriated data transforming personal lives into exploitable information."](../Magnifica_Humanitas-EN.md#4colonialism)
 
 <!-- -------------------------------------------------------------------------- -->
-Yes, AI can very easily be colonial;
+Yes, Ai can very easily be colonial;
 because it stymies social imagination, creativity and insight.<!--
 -->
-[The speed of AI extinguishes the desire to ask the questions.](../Magnifica_Humanitas-EN.md#4extinguish)
+[The speed of Ai extinguishes the desire to ask the questions.](../Magnifica_Humanitas-EN.md#4extinguish)
 Pope Leo warns us that knowing is not merely an accumulation of data already stimulated by technology,
 but rather the ability to engage in the four basic human basic activities that Lonergan suggested that are:
 experiencing, understanding, judging and deciding.<!--
 -->
 Knowing goes with these four operations.
-[Pope Leo cautions us not to forfeit wonder to AI.](../Magnifica_Humanitas-EN.md#3wonder)
+[Pope Leo cautions us not to forfeit wonder to Ai.](../Magnifica_Humanitas-EN.md#3wonder)
 And to remember that,
-["Nothing in the world of AI is immaterial or magical."](../Magnifica_Humanitas-EN.md#4magic)<!--
+["Nothing in the world of Ai is immaterial or magical."](../Magnifica_Humanitas-EN.md#4magic)<!--
 -->
 [He suggests rethinking the role of teachers, schools and evaluation methods](../Magnifica_Humanitas-EN.md#4rethink)
 to provide an authentically integrated education that forms the inner and the whole person enabling growth in virtue.
@@ -348,7 +348,7 @@ we can cry with each other.
 
 <!-- -------------------------------------------------------------------------- -->
 **Finally, the fourth caution** articulated by Pope Leo concern the protection of workers, especially the vulnerable workers.
-AI is increasing the vulnerability of those seeking jobs, especially in developing countries.<!--
+Ai is increasing the vulnerability of those seeking jobs, especially in developing countries.<!--
 -->
 *Magnificent humanitas* recalls the need to look beyond GDP, and like for Francis, to care for our common home and
 break ["the chains of new forms of slavery."](../Magnifica_Humanitas-EN.md#breaking-the-chains-of-new-forms-of-slavery)<!--
@@ -367,14 +367,14 @@ urging us to
 [So technology should serve human flourishing and human dignity, not control conscienceness.](../Magnifica_Humanitas-EN.md#4control)
 Pope Leo denounce a technological development that replace humanity and
 [widens the gap between the rich and the poor](../Magnifica_Humanitas-EN.md#4widen),
-as AI tends to do---following the patterns of economic globalization.<!--
+as Ai tends to do---following the patterns of economic globalization.<!--
 -->
 As Pope Francis already suggested in the World Day of Peace letter in January 2024,
 "technological development that does not lead it to an improvement in the quality of life of all humanity,
 but on the contrary, aggravate, inequalities and conflict can never count is true progress."<!--
 -->
 *Magnificent Humanitas* sheds light on the trans-national actors and international forces at play
-that benefit from AI to the detriment of the poor, especially the workers who are the poorest.<!--
+that benefit from Ai to the detriment of the poor, especially the workers who are the poorest.<!--
 -->
 And I quote Pope Leo saying,
 "[who pay the highest price at the poorest.](../Magnifica_Humanitas-EN.md#4highest)
@@ -393,8 +393,8 @@ Indeed some mining workers, the mining workers, define the place and condition o
 The ethical obligation to shutter these oppressive chains and defend the right of vulnerable workers rests with us all.<!--
 -->
 And to conclude, *Magnifica Humanitas* reminds us that safeguarding the dignity of all workers is fundamental to the common good.
-Especially in the age of AI, where workers suffering often goes unnoticed in the global supply chains
-as AI provide user with immediate result,
+Especially in the age of Ai, where workers suffering often goes unnoticed in the global supply chains
+as Ai provide user with immediate result,
 leaving them without understanding who’s life made those results possible.
 And here I think, especially of all immigrant workers, including the farm workers, most of whom do put food on our tables.
 
@@ -446,7 +446,7 @@ The future of artificial intelligence, too, is a building site.
 It can contribute to a more just coexistence, support the care of our common home, and serve the development of peoples.
 But it can also concentrate power, exacerbate inequalities, and leave behind those who are already on the margins.<!--
 -->
-*The direction that AI takes is not written into the technology itself.*
+*The direction that Ai takes is not written into the technology itself.*
 It depends on our choices,
 on the institutions that host and underpin that choosing,
 and on our ability to manage innovation responsibly to serve the common good.
@@ -517,7 +517,7 @@ The digital construction site and the construction site of our common home conve
 "What kind of world are we building? And what place does the human person have in it?"<!--
 -->
 This arises on the material level too,
-given that the most advanced AI systems require energy infrastructure on a massive scale.
+given that the most advanced Ai systems require energy infrastructure on a massive scale.
 
 <!-- ------------------------------------------------------------------------ -->
 *The digital transition is also an ecological issue.*
