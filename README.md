@@ -1,4 +1,4 @@
-# [Remaining human in the age of AI](https://www.vaticannews.va/en/pope/news/2026-05/encyclical-magnifica-humanitas-editorial-tornielli-ai-pope-leo.html)
+# [Remaining human in the age of Ai](https://www.vaticannews.va/en/pope/news/2026-05/encyclical-magnifica-humanitas-editorial-tornielli-ai-pope-leo.html)
 Remaining human in the age of Artificial Intelligence: [***Magnifica Humanitas***](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html)
 
 *[**Truly Know**](#know-his-teachings) Pope Leo XIV's social teachings* (+42,000 words)
@@ -71,20 +71,20 @@ to enter a excellent medical school.
 * 2026/10/07-2026/10/14 Pope Leo calls for:
   * [Ten years after Amoris Laetitia: proclaiming the Gospel with families today](https://www.amorislaetitia.va/en.html)
   * [Amoris Laetitia](https://www.vatican.va/content/dam/francesco/pdf/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia_en.pdf); Pope Francis "Joy of Love"
-* 2026/10/05 [NYC AI Hearing Raises Major Questions](https://patch.com/new-york/ditmaspark/s/kt1fx/nyc-ai-hearing-raises-major-questions)
+* 2026/10/05 [NYC Ai Hearing Raises Major Questions](https://patch.com/new-york/ditmaspark/s/kt1fx/nyc-ai-hearing-raises-major-questions)
 * 2026/09/29 Before the presentation of the encyclical, The New York Times reports:    
-  [Billionaire co-founder of Anthropic pressured Pope-claiming AI models might be "conscious"](https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html);    
+  [Billionaire co-founder of Anthropic pressured Pope-claiming Ai models might be "conscious"](https://www.nytimes.com/2026/09/29/us/anthropic-claude-morals-ai.html);    
   Pope Leo XIV stood firm that "so-called artificial intelligences" [do not have a moral conscience](https://github.com/dvklopfenstein/Magnifica_Humanitas/blob/main/Magnifica_Humanitas-EN.md#p099_ch3_AI) (p99). 
 * 2026/07/31 [Rock legend Patti Smith meets fellow Chicago legend, Pope Leo XIV](https://www.americamagazine.org/news/2026/07/31/patti-smith-pope-leo/)
-* 2026/06/02 [Mathematicians issue public cry for help and call to action regarding AI](https://leidendeclaration.ai/)
+* 2026/06/02 [Mathematicians issue public cry for help and call to action regarding Ai](https://leidendeclaration.ai/)
 * 2026/05/28 [Peter Thiel leaves the United States](https://www.nytimes.com/2026/05/28/world/americas/peter-thiel-argentina.html)
 * 2026/05/28 [Is Pope Leo’s Gandalf quote a dig at Peter Thiel?](https://wherepeteris.com/is-pope-leos-gandalf-quote-a-dig-at-peter-thiel/)
 * 2026/05/25 [Is Magnifica Humanitas aimed at Peter Thiel’s techno-political empire?](https://thecatholicherald.com/article/is-magnifica-humanitas-aimed-at-peter-thiels-techno-political-empire)
 * 2026/05/25 [Pope Leo XIV makes historic apology for Holy See's own role in legitimizing slavery](https://abcnews.com/International/wireStory/pope-leo-xiv-makes-historic-apology-holy-sees-133279925)
-* 2026/05/25 [Pope Leo’s ‘Magnifica humanitas’: AI must serve humanity not concentrate power](https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html)
-* 2025/05/13 [Faith Meets AI And Tech In Vatican’s Bold Move Under Pope Leo XIV](https://www.forbes.com/sites/torconstantino/2025/05/13/faith-meets-ai-and-tech-in-vaticans-bold-move-under-pope-leo-xiv/)
+* 2026/05/25 [Pope Leo’s ‘Magnifica humanitas’: Ai must serve humanity not concentrate power](https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-encyclical-magnifica-humanitas-ai.html)
+* 2025/05/13 [Faith Meets Ai And Tech In Vatican’s Bold Move Under Pope Leo XIV](https://www.forbes.com/sites/torconstantino/2025/05/13/faith-meets-ai-and-tech-in-vaticans-bold-move-under-pope-leo-xiv/)
 * 2024/12/21 [Twenty-six year-old OpenAI whistleblower found dead in San Francisco apartment](https://www.bbc.com/news/articles/cd0el3r2nlko)
-* 2024/04/24 [Cisco Systems joins Microsoft, IBM in Vatican pledge to ensure ethical use and development of AI](https://apnews.com/article/pope-ai-artificial-intelligence-cisco-microsoft-ibm-79b279570b2e7a2d945c452852a19657)
+* 2024/04/24 [Cisco Systems joins Microsoft, IBM in Vatican pledge to ensure ethical use and development of Ai](https://apnews.com/article/pope-ai-artificial-intelligence-cisco-microsoft-ibm-79b279570b2e7a2d945c452852a19657)
 
 
 <!-- ---------------------------------------------------------------------------- -->
@@ -99,10 +99,10 @@ to enter a excellent medical school.
 * [GitHub Search for *Magnifica Humanitas*](https://github.com/search?q=Magnifica+Humanitas&type=repositories)
 * [GitHub Search for Vatican](https://github.com/search?q=vatican&type=repositories)
 * [This repo](https://dvklopfenstein.github.io/Magnifica_Humanitas/)
-* [Skilled coders](https://www.youtube.com/@brettcodes/videos) [hate AI (LLM models specifically):](https://www.youtube.com/watch?v=2ZU3j4GQ4K8&list=PLCAnsuyJ3jb4)
+* [Skilled coders](https://www.youtube.com/@brettcodes/videos) [hate Ai (LLM models specifically):](https://www.youtube.com/watch?v=2ZU3j4GQ4K8&list=PLCAnsuyJ3jb4)
   * [A year of agentic coding and its results](https://youtu.be/2ZU3j4GQ4K8?si=cyRQtbwpyosKQQM5)
-  * [Prototyping and building production projects was possible before without AI](https://youtu.be/P6FZKrE-Hfo?si=ps7MVwU0LoP27szo)
-  * [Quitting AI greatly improved this coder's mental health and enjoyment of life](https://youtu.be/Er6nrS46z4c?si=m5i4nFgrO0ZJoUG5)
+  * [Prototyping and building production projects was possible before without Ai](https://youtu.be/P6FZKrE-Hfo?si=ps7MVwU0LoP27szo)
+  * [Quitting Ai greatly improved this coder's mental health and enjoyment of life](https://youtu.be/Er6nrS46z4c?si=m5i4nFgrO0ZJoUG5)
 * [A computer scientist's podcast](https://www.thedeeplife.com/podcasts)
 * [transcript](https://www.rev.com/transcripts/pope-leo-xiv-on-ai)
 
