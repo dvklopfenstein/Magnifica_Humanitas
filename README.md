@@ -99,10 +99,10 @@ to enter a excellent medical school.
 * [GitHub Search for *Magnifica Humanitas*](https://github.com/search?q=Magnifica+Humanitas&type=repositories)
 * [GitHub Search for Vatican](https://github.com/search?q=vatican&type=repositories)
 * [This repo](https://dvklopfenstein.github.io/Magnifica_Humanitas/)
-* [Skilled coders](https://www.youtube.com/@brettcodes/videos) [hate Ai (LLM models specifically):](https://www.youtube.com/watch?v=2ZU3j4GQ4K8&list=PLCAnsuyJ3jb4)
-  * [A year of agentic coding and its results](https://youtu.be/2ZU3j4GQ4K8?si=cyRQtbwpyosKQQM5)
-  * [Prototyping and building production projects was possible before without Ai](https://youtu.be/P6FZKrE-Hfo?si=ps7MVwU0LoP27szo)
-  * [Quitting Ai greatly improved this coder's mental health and enjoyment of life](https://youtu.be/Er6nrS46z4c?si=m5i4nFgrO0ZJoUG5)
+* Skilled coders hate Ai (LLM models specifically):
+  * A year of agentic coding and its results
+  * Prototyping and building production projects was possible before without Ai
+  * Quitting Ai greatly improved this coder's mental health and enjoyment of life
 * [A computer scientist's podcast](https://www.thedeeplife.com/podcasts)
 * [transcript](https://www.rev.com/transcripts/pope-leo-xiv-on-ai)
 
