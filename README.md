@@ -55,11 +55,14 @@ DO NOT REMOVE
 <!-- ---------------------------------------------------------------------------- -->
 # *Know his teachings*
 *Know*, in your heart and in your mind and in your body, the principles of Social Doctrine (Social Teaching)
-by absorbing Pope Leo XIV's reflections found in ***Magnifica Humanitas*** forty-two thousand words.
+by absorbing Pope Leo XIV's reflections found in ***Magnifica Humanitas*** forty-two thousand words (the length of a novel).
 
 *Know* by using Anki spaced-repetition flash cards-the same free flashcard system
-that Medical students use to study tens of thousands of concepts to pass the MCATs
-to enter a excellent medical school.
+that Medical students use to study 10,000+ concepts to pass the MCAT —
+a test required to enter medical school.
+
+The *Fundamentals Version* of the flashcards contain the minimal number of flashcards to study the *Magnifica Humanitas*;
+the coverage is comprehensive — all 76 sections of Pope Leo's writings are illuminated with flashcards.
 
 <!-- ---------------------------------------------------------------------------- -->
 # [Why markdown?](doc/why_markdown.md)
