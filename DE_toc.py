@@ -35,9 +35,9 @@ TOCLINES = [
     """   D. Vergewisserung für die Kirche"""                         , # Vergewisserung für die Kirche
     """  K3. DRITTES: TECHNIK UND HERRSCHAFT. DIE GRÖSSE DER MENSCHLICHEN PERSON ANGESICHTS DER VERSPRECHEN DER KI""", # Drittes Kapitel: Technik und Herrschaft. Die Grösse der Menschlichen Person Angesichts der Versprechen der KI
     """   A. Das Technokratisches Paradigma und die digitale Macht""" , # Das Technokratisches Paradigma und die digitale Macht
-    """   B. Künstliche Intelligenz"""                                , # Künstliche Intelligenz
+    """   B. Künstliche intelligenz"""                                , # Künstliche Intelligenz
     """    1. Ein wertvolles Hilfsmittel, das Vorsicht erfordert"""   , # Ein wertvolles Hilfsmittel, das Vorsicht erfordert
-    """    2. Verantwortung, Transparenz und Steuerung von KI"""      , # Verantwortung, Transparenz und Steuerung von KI
+    """    2. Verantwortung, Transparenz und Steuerung von Ki"""      , # Verantwortung, Transparenz und Steuerung von KI
     """   C. Was wir nicht verlieren dürfen"""                        , # Was wir nicht verlieren dürfen
     """    1. Zugrundeliegende Narrative: Transhumanismus und Posthumanismus""", # Zugrundeliegende Narrative: Transhumanismus und Posthumanismus
     """    2. Die Begrenztheit, das Herz, die Größe des Menschen"""   , # Die Begrenztheit, das Herz, die Größe des Menschen
@@ -64,7 +64,7 @@ TOCLINES = [
     """   B. Die Kultur der Macht"""                                  , # Die Kultur der Macht
     """    1. Die Normalisierung des Krieges"""                       , # Die Normalisierung des Krieges
     """    2. Entgrenzte Gewalt"""                                    , # Entgrenzte Gewalt
-    """    3. Waffen und KI"""                                        , # Waffen und KI
+    """    3. Waffen und Ki"""                                        , # Waffen und KI
     """    4. Die Krise des Multilateralismus"""                      , # Die Krise des Multilateralismus
     """    5. Ein vermeintlicher politischer Realismus"""             , # Ein vermeintlicher politischer Realismus
     """   C. Die Zivilisation der Liebe errichten"""                  , # Die Zivilisation der Liebe errichten

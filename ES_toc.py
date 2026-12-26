@@ -69,7 +69,7 @@ TOCLINES = [
     """   B. La cultura del poder"""               , # La cultura del poder
     """    1. La normalización de la guerra"""     , # La normalización de la guerra
     """    2. La fuerza sin límites"""             , # La fuerza sin límites
-    """    3. Armas e IA"""                        , # Armas e IA
+    """    3. Armas e iA"""                        , # Armas e IA
     """    4. La crisis del multilateralismo"""    , # La crisis del multilateralismo
     """    5. Un supuesto realismo político"""     , # Un supuesto realismo político
     """   C. Construir la civilización del amor""" , # Construir la civilización del amor

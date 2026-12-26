@@ -24,6 +24,8 @@ is intended for extensive circulation
 ## 1. The Encyclical
 Pope Leo's 42,000 word Encyclical, [***Magnifica Humanitas***](https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html), presented Monday, May 25, 2026.
 * [**Vatican Audiobook**](https://www.vaticannews.va/en/podcast/magnifica-humanitas.html) (free: $0) read by real human persons
+* [**Short videos**](https://youtube.com/playlist?list=PLnS3YdZwNB2wrf8B-9HhdTbgW1cp4afyB&si=rL7ccDpIFUP2X3bD) **from the** [**Vatican**](https://www.youtube.com/@VaticanIHD):
+  * [English](
 * [**markdown**](https://github.com/dvklopfenstein/Magnifica_Humanitas/blob/main/Magnifica_Humanitas-EN.md) to:
   * [**edit**](https://github.com/dvklopfenstein/Magnifica_Humanitas/fork) notes or
   * [**view**](https://github.com/biaojiang/mdviewer) rendered markdown locally
@@ -99,7 +101,9 @@ to enter a excellent medical school.
 * [GitHub Search for *Magnifica Humanitas*](https://github.com/search?q=Magnifica+Humanitas&type=repositories)
 * [GitHub Search for Vatican](https://github.com/search?q=vatican&type=repositories)
 * [This repo](https://dvklopfenstein.github.io/Magnifica_Humanitas/)
+* [Prominent Stanford RNA researcher no longer using Claude due to their thieving](https://lnkd.in/p/eWtUxKNU)
 * [Skilled coders](https://www.youtube.com/@brettcodes/videos) [hate Ai (LLM models specifically):](https://www.youtube.com/watch?v=2ZU3j4GQ4K8&list=PLCAnsuyJ3jb4)
+  * NOTE: Tech bros threatened him at his home, causing him to remove these public posts
   * [A year of agentic coding and its results](https://youtu.be/2ZU3j4GQ4K8?si=cyRQtbwpyosKQQM5)
   * [Prototyping and building production projects was possible before without Ai](https://youtu.be/P6FZKrE-Hfo?si=ps7MVwU0LoP27szo)
   * [Quitting Ai greatly improved this coder's mental health and enjoyment of life](https://youtu.be/Er6nrS46z4c?si=m5i4nFgrO0ZJoUG5)
