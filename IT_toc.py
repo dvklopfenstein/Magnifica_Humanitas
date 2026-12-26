@@ -35,11 +35,11 @@ TOCLINES = [
     """   C. Lo sviluppo umano integrale"""             , # Lo sviluppo umano integrale
     """   D. Una verifica per la Chiesa"""              , # Una verifica per la Chiesa
 
-    """  C3. TECNICA E DOMINIO"""                       , # Capitolo Terzo: Tecnica e Dominio. La Grandezza della Persona Umana Davanti alle Promesse dell’IA
+    """  C3. TECNICA E DOMINIO"""                       , # Capitolo Terzo: Tecnica e Dominio. La Grandezza della Persona Umana Davanti alle Promesse dell’iA
     """   A. Paradigma tecnocratico e potere"""         , # Il paradigma tecnocratico e il potere digitale
     """   B. L’intelligenza artificiale"""              , # L’intelligenza artificiale
-    """    1. IA richiede attenzione"""                 , # Un aiuto prezioso che richiede attenzione
-    """    2. Responsabilità dell’IA"""                 , # Responsabilità, trasparenza e governo dell’IA
+    """    1. iA richiede attenzione"""                 , # Un aiuto prezioso che richiede attenzione
+    """    2. Responsabilità dell’iA"""                 , # Responsabilità, trasparenza e governo dell’iA
     """   C. Ciò che non possiamo perdere"""            , # Ciò che non possiamo perdere
     """    1. trans- e post-umanesimo"""                , # Narrazioni di fondo: transumanesimo e postumanesimo
     """    2. Il cuore e la grandezza"""                , # Il limite, il cuore, la grandezza dell’essere umano
@@ -68,7 +68,7 @@ TOCLINES = [
     """   B. La cultura della potenza"""                , # La cultura della potenza
     """    1. Normalizzazione della guerra"""           , # La normalizzazione della guerra
     """    2. La forza senza limiti"""                  , # La forza senza limiti
-    """    3. Armi e IA"""                              , # Armi e IA
+    """    3. Armi e iA"""                              , # Armi e iA
     """    4. Crisi del multilateralismo"""             , # La crisi del multilateralismo
     """    5. Presunto realismo politico"""             , # Un presunto realismo politico
     """   C. Costruire civiltà dell’amore"""            , # Costruire la civiltà dell’amore

@@ -36,11 +36,11 @@ TOCLINES = [
     """   C. Le développement humain intégral"""                      , # Le développement humain intégral
     """   D. Un examen pour l’Église"""                               , # Un examen pour l’Église
 
-    """  C3. TECHNIQUE ET MAÎTRISE LA GRANDEUR DE LA PERSONNE HUMAINE FACE AUX PROMESSES DE L’IA""", # Chapitre 3: Technique et Maîtrise la Grandeur de la Personne Humaine Face aux Promesses de l’IA
+    """  C3. TECHNIQUE ET MAÎTRISE LA GRANDEUR DE LA PERSONNE HUMAINE FACE AUX PROMESSES DE L’iA""", # Chapitre 3: Technique et Maîtrise la Grandeur de la Personne Humaine Face aux Promesses de l’iA
     """   A. Le paradigme technocratique et le pouvoir numérique"""   , # Le paradigme technocratique et le pouvoir numérique
     """   B. L’intelligence artificielle"""                           , # L’intelligence artificielle
     """    1. Une aide précieuse qui requiert de l’attention"""       , # Une aide précieuse qui requiert de l’attention
-    """    2. Responsabilité, transparence et gouvernance de l’IA"""  , # Responsabilité, transparence et gouvernance de l’IA
+    """    2. Responsabilité, transparence et gouvernance de l’iA"""  , # Responsabilité, transparence et gouvernance de l’iA
     """   C. Ce que nous ne pouvons pas perdre"""                     , # Ce que nous ne pouvons pas perdre
     """    1. Récits de fond : transhumanisme et posthumanisme"""     , # Récits de fond : transhumanisme et posthumanisme
     """    2. La limite, le cœur, la grandeur de l’être humain"""     , # La limite, le cœur, la grandeur de l’être humain
@@ -69,7 +69,7 @@ TOCLINES = [
     """   B. La culture du pouvoir"""                                 , # La culture du pouvoir
     """    1. La banalisation de la guerre"""                         , # La banalisation de la guerre
     """    2. La force sans limites"""                                , # La force sans limites
-    """    3. Armes et IA"""                                          , # Armes et IA
+    """    3. Armes et iA"""                                          , # Armes et iA
     """    4. La crise du multilatéralisme"""                         , # La crise du multilatéralisme
     """    5. Un prétendu réalisme politique"""                       , # Un prétendu réalisme politique
     """   C. Construire la civilisation de l’amour"""                 , # Construire la civilisation de l’amour

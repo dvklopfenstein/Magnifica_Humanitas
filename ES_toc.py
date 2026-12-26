@@ -39,8 +39,8 @@ TOCLINES = [
     """  C3. TÉCNICA Y DOMINIO"""                  , # Capítulo Tercero: Técnica y Dominio. La Grandeza de la Persona Humana ante las Promesas de la IA
     """   A. Paradigma tecnocrático y el poder"""  , # El paradigma tecnocrático y el poder digital
     """   B. La inteligencia artificial"""         , # La inteligencia artificial
-    """    1. IA requiere atención"""              , # Una ayuda valiosa que requiere atención
-    """    2. Responsabilidad la IA"""             , # Responsabilidad, transparencia y gobernanza de la IA
+    """    1. iA requiere atención"""              , # Una ayuda valiosa que requiere atención
+    """    2. Responsabilidad la iA"""             , # Responsabilidad, transparencia y gobernanza de la IA
     """   C. Lo que no podemos perder"""           , # Lo que no podemos perder
     """    1. trans- y post-humanismo"""           , # Narrativas de fondo: transhumanismo y posthumanismo
     """    2. El corazón del ser humano"""         , # El límite, el corazón, la grandeza del ser humano
@@ -69,7 +69,7 @@ TOCLINES = [
     """   B. La cultura del poder"""               , # La cultura del poder
     """    1. La normalización de la guerra"""     , # La normalización de la guerra
     """    2. La fuerza sin límites"""             , # La fuerza sin límites
-    """    3. Armas e IA"""                        , # Armas e IA
+    """    3. Armas e iA"""                        , # Armas e IA
     """    4. La crisis del multilateralismo"""    , # La crisis del multilateralismo
     """    5. Un supuesto realismo político"""     , # Un supuesto realismo político
     """   C. Construir la civilización del amor""" , # Construir la civilización del amor
